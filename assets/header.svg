@@ -1,8 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg"
-     width="1000" height="360"
-     viewBox="0 0 1000 360"
-     role="img"
-     aria-labelledby="title description">
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="360" viewBox="0 0 1000 360" role="img" aria-labelledby="title description">
 
   <title id="title">David García — Web Development Student</title>
   <desc id="description">Turning ideas into code. Animated monochrome header.</desc>
@@ -47,18 +44,11 @@
 
     <!-- GRID -->
     <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M40 0H0V40"
-            fill="none"
-            stroke="#ffffff"
-            stroke-opacity=".025"/>
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity=".025"/>
     </pattern>
 
     <!-- FRAME -->
-    <clipPath id="frame">
-      <rect width="1000" height="360" rx="14"/>
-    </clipPath>
-
-  </defs>
+    <clipPath><path d="M14 0H986Q1000 0 1000 14V360H0V14Q0 0 14 0Z"/></clipPath></defs>
 
   <style>
 
@@ -173,24 +163,14 @@
   <g clip-path="url(#frame)">
 
     <!-- BACKGROUND -->
-    <rect width="1000"
-          height="360"
-          fill="url(#background)"/>
+    <rect width="1000" height="360" fill="url(#background)"/>
 
-    <rect width="1000"
-          height="360"
-          fill="url(#grid)"/>
+    <rect width="1000" height="360" fill="url(#grid)"/>
 
-    <ellipse cx="500"
-             cy="125"
-             rx="340"
-             ry="210"
-             fill="url(#ambient)"/>
+    <ellipse cx="500" cy="125" rx="340" ry="210" fill="url(#ambient)"/>
 
     <!-- CORNER DETAILS -->
-    <g fill="none"
-       stroke="#aeb4be"
-       stroke-opacity=".5">
+    <g fill="none" stroke="#aeb4be" stroke-opacity=".5">
 
       <path d="M20 48V20H48"/>
       <path d="M952 20H980V48"/>
@@ -200,17 +180,13 @@
     </g>
 
     <!-- TOP LABELS -->
-    <g fill="#a1a19d"
-       font-size="10"
-       class="mono">
+    <g fill="#a1a19d" font-size="10" class="mono">
 
       <text x="40" y="43">
         DG / DEVELOPER PROFILE
       </text>
 
-      <text x="960"
-            y="43"
-            text-anchor="end">
+      <text x="960" y="43" text-anchor="end">
         EST. 2025
       </text>
 
@@ -241,53 +217,25 @@
     <!-- ORBITAL SYSTEM -->
     <g fill="none">
 
-      <circle cx="500"
-              cy="125"
-              r="90"
-              stroke="#30302e"
-              stroke-dasharray="2 7"/>
+      <circle cx="500" cy="125" r="90" stroke="#30302e" stroke-dasharray="2 7"/>
 
       <g class="orbit-one">
 
-        <ellipse cx="500"
-                 cy="125"
-                 rx="115"
-                 ry="62"
-                 transform="rotate(-25 500 125)"
-                 stroke="url(#orbit)"
-                 stroke-opacity=".6"/>
+        <ellipse cx="500" cy="125" rx="115" ry="62" transform="rotate(-25 500 125)" stroke="url(#orbit)" stroke-opacity=".6"/>
 
-        <circle cx="604.2"
-                cy="76.4"
-                r="3"
-                fill="#e5e7eb"
-                filter="url(#glow)"/>
+        <circle cx="604.2" cy="76.4" r="3" fill="#e5e7eb" filter="url(#glow)"/>
 
       </g>
 
       <g class="orbit-two">
 
-        <ellipse cx="500"
-                 cy="125"
-                 rx="105"
-                 ry="70"
-                 transform="rotate(35 500 125)"
-                 stroke="#aeb4be"
-                 stroke-opacity=".25"/>
+        <ellipse cx="500" cy="125" rx="105" ry="70" transform="rotate(35 500 125)" stroke="#aeb4be" stroke-opacity=".25"/>
 
-        <circle cx="586"
-                cy="185.2"
-                r="2"
-                fill="#aeb4be"
-                filter="url(#glow)"/>
+        <circle cx="586" cy="185.2" r="2" fill="#aeb4be" filter="url(#glow)"/>
 
       </g>
 
-      <circle cx="500"
-              cy="125"
-              r="67"
-              stroke="#aeb4be"
-              stroke-opacity=".12"/>
+      <circle cx="500" cy="125" r="67" stroke="#aeb4be" stroke-opacity=".12"/>
 
     </g>
 
@@ -297,49 +245,13 @@
       <g transform="translate(435.8 59) scale(1.2)">
 
         <!-- ORIGINAL D -->
-        <path
-          d="M12 18
-             H35
-             C52 18 62 29 62 44
-             C62 59 52 70 35 70
-             H12 Z
-             M28 32
-             V56
-             H35
-             C43 56 48 52 48 44
-             C48 36 43 32 35 32
-             Z"
-          fill="#f1f1ef"
-          fill-rule="evenodd"/>
+        <path d="M12 18              H35              C52 18 62 29 62 44              C62 59 52 70 35 70              H12 Z              M28 32              V56              H35              C43 56 48 52 48 44              C48 36 43 32 35 32              Z" fill="#f1f1ef" fill-rule="evenodd"/>
 
         <!-- IMPROVED G -->
-        <path
-          d="M94 44
-             L85 54
-             C81 50 77 48 72 48
-             C62 48 55 56 55 66
-             C55 76 62 83 72 83
-             H82
-             V73
-             H71
-             V61
-             H95
-             V89
-             C88 94 80 96 72 96
-             C55 96 42 83 42 66
-             C42 49 55 35 72 35
-             C81 35 88 38 94 44
-             Z"
-          fill="#f1f1ef"/>
+        <path d="M94 44              L85 54              C81 50 77 48 72 48              C62 48 55 56 55 66              C55 76 62 83 72 83              H82              V73              H71              V61              H95              V89              C88 94 80 96 72 96              C55 96 42 83 42 66              C42 49 55 35 72 35              C81 35 88 38 94 44              Z" fill="#f1f1ef"/>
 
         <!-- ORIGINAL DIAGONAL SLASH -->
-        <path
-          d="M17 83
-             L87 14
-             L76 33
-             L28 78
-             Z"
-          fill="#aeb4be"/>
+        <path d="M17 83              L87 14              L76 33              L28 78              Z" fill="#aeb4be"/>
 
       </g>
 
@@ -348,13 +260,7 @@
     <!-- NAME -->
     <g class="name">
 
-      <text x="500"
-            y="240"
-            text-anchor="middle"
-            font-size="43"
-            font-weight="700"
-            letter-spacing="5"
-            fill="url(#silver)">
+      <text x="500" y="240" text-anchor="middle" font-size="43" font-weight="700" letter-spacing="5" fill="url(#silver)">
         DAVID GARCÍA
       </text>
 
@@ -363,12 +269,7 @@
     <!-- PROFESSIONAL ROLE -->
     <g class="role">
 
-      <text x="500"
-            y="270"
-            text-anchor="middle"
-            font-size="13"
-            class="mono"
-            fill="#a1a19d">
+      <text x="500" y="270" text-anchor="middle" font-size="13" class="mono" fill="#a1a19d">
         WEB DEVELOPMENT STUDENT
       </text>
 
@@ -377,36 +278,22 @@
     <!-- TAGLINE -->
     <g class="tagline">
 
-      <text x="500"
-            y="303"
-            text-anchor="middle"
-            font-size="18"
-            fill="#f1f1ef">Turning ideas into code.<tspan class="cursor" fill="#aeb4be">_</tspan></text>
+      <text x="500" y="303" text-anchor="middle" font-size="18" fill="#f1f1ef">Turning ideas into code.<tspan class="cursor" fill="#aeb4be">_</tspan></text>
 
     </g>
 
     <!-- BOTTOM DETAILS -->
-    <path d="M40 320H960"
-          stroke="#30302e"/>
+    <path d="M40 320H960" stroke="#30302e"/>
 
-    <circle class="status"
-            cx="44"
-            cy="337"
-            r="3"
-            fill="#e5e7eb"
-            filter="url(#glow)"/>
+    <circle class="status" cx="44" cy="337" r="3" fill="#e5e7eb" filter="url(#glow)"/>
 
-    <g class="mono"
-       font-size="9"
-       fill="#a1a19d">
+    <g class="mono" font-size="9" fill="#a1a19d">
 
       <text x="56" y="340">
         ALWAYS LEARNING
       </text>
 
-      <text x="960"
-            y="340"
-            text-anchor="end">
+      <text x="960" y="340" text-anchor="end">
         BUILD · LEARN · REPEAT
       </text>
 
@@ -415,12 +302,4 @@
   </g>
 
   <!-- OUTER BORDER -->
-  <rect x=".5"
-        y=".5"
-        width="999"
-        height="359"
-        rx="14"
-        fill="none"
-        stroke="#30302e"/>
-
-</svg>
+  </svg>

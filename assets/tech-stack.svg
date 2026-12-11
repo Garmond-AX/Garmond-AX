@@ -1,11 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg"
-     xmlns:xlink="http://www.w3.org/1999/xlink"
-     width="1000" height="660"
-     viewBox="0 0 1000 660"
-     role="img"
-     aria-labelledby="title description">
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="680" viewBox="0 0 1000 680" role="img" aria-labelledby="title description">
 
-  <title id="title">Tech Stack</title>
+  <rect width="1000" height="680" fill="#141414"/><title id="title">Tech Stack</title>
   <desc id="description">
     Frontend, backend, programming languages, databases,
     development tools and infrastructure.
@@ -35,101 +31,53 @@
 
     <!-- REUSABLE CARD -->
     <g id="card">
-      <rect width="172" height="94" rx="8"
-            fill="url(#card-background)"
-            stroke="#30302e"/>
-      <path d="M12 1H160"
-            stroke="#aeb4be"
-            stroke-opacity=".15"/>
-      <circle class="indicator"
-              cx="157" cy="14" r="2"
-              fill="#aeb4be"/>
+      <rect width="172" height="94" rx="8" fill="url(#card-background)" stroke="#30302e"/>
+      <path d="M12 1H160" stroke="#aeb4be" stroke-opacity=".15"/>
+      <circle class="indicator" cx="157" cy="14" r="2" fill="#aeb4be"/>
     </g>
 
     <!-- HTML5 -->
     <g id="html-icon">
-      <path d="M5 3H35L32 34L20 38L8 34Z"
-            fill="#aeb4be"/>
-      <path d="M20 6H32L29 32L20 35Z"
-            fill="#e5e7eb"/>
-      <path d="M12 11H28L27.5 15H16.5L17 19H27L26 28L20 30L14 28L13.5 23H18L18.3 25L20 26L22.5 25L23 23H13Z"
-            fill="#171717"/>
+      <path d="M5 3H35L32 34L20 38L8 34Z" fill="#aeb4be"/>
+      <path d="M20 6H32L29 32L20 35Z" fill="#e5e7eb"/>
+      <path d="M12 11H28L27.5 15H16.5L17 19H27L26 28L20 30L14 28L13.5 23H18L18.3 25L20 26L22.5 25L23 23H13Z" fill="#171717"/>
     </g>
 
     <!-- CSS3 -->
     <g id="css-icon">
-      <path d="M5 3H35L32 34L20 38L8 34Z"
-            fill="#aeb4be"/>
-      <path d="M20 6H32L29 32L20 35Z"
-            fill="#e5e7eb"/>
-      <path d="M12 11H28L27 15L17 19H26.5L25.5 28L20 30L14 28L13.5 23H18L18.3 25L20 26L22 25L22.5 23H13L12.5 19L22 15H12Z"
-            fill="#171717"/>
+      <path d="M5 3H35L32 34L20 38L8 34Z" fill="#aeb4be"/>
+      <path d="M20 6H32L29 32L20 35Z" fill="#e5e7eb"/>
+      <path d="M12 11H28L27 15L17 19H26.5L25.5 28L20 30L14 28L13.5 23H18L18.3 25L20 26L22 25L22.5 23H13L12.5 19L22 15H12Z" fill="#171717"/>
     </g>
 
     <!-- JAVASCRIPT -->
     <g id="js-icon">
-      <rect x="3" y="3" width="34" height="34"
-            rx="3" fill="#e5e7eb"/>
-      <text x="20" y="29"
-            text-anchor="middle"
-            font-size="21"
-            font-weight="700"
-            fill="#171717">JS</text>
+      <rect x="3" y="3" width="34" height="34" rx="3" fill="#e5e7eb"/>
+      <text x="20" y="29" text-anchor="middle" font-size="21" font-weight="700" fill="#171717">JS</text>
     </g>
 
     <!-- TYPESCRIPT -->
     <g id="ts-icon">
-      <rect x="3" y="3" width="34" height="34"
-            rx="3" fill="#aeb4be"/>
-      <text x="20" y="29"
-            text-anchor="middle"
-            font-size="21"
-            font-weight="700"
-            fill="#171717">TS</text>
+      <rect x="3" y="3" width="34" height="34" rx="3" fill="#aeb4be"/>
+      <text x="20" y="29" text-anchor="middle" font-size="21" font-weight="700" fill="#171717">TS</text>
     </g>
 
     <!-- PHP -->
     <g id="php-icon">
-      <ellipse cx="20" cy="20" rx="19" ry="12"
-               fill="#aeb4be"/>
-      <text x="20" y="24"
-            text-anchor="middle"
-            font-size="14"
-            font-weight="700"
-            font-style="italic"
-            fill="#171717">php</text>
+      <ellipse cx="20" cy="20" rx="19" ry="12" fill="#aeb4be"/>
+      <text x="20" y="24" text-anchor="middle" font-size="14" font-weight="700" font-style="italic" fill="#171717">php</text>
     </g>
 
     <!-- PYTHON -->
     <g id="python-icon">
-      <path d="M20 3
-               C9 3 8 6 8 12
-               V17H22V19H6
-               C2 19 2 24 2 28
-               C2 34 6 35 12 35
-               V29C12 23 16 21 21 21
-               H28C32 21 34 18 34 13
-               V9C34 4 28 3 20 3Z"
-            fill="#e5e7eb"/>
-      <path d="M20 37
-               C31 37 32 34 32 28
-               V23H18V21H34
-               C38 21 38 16 38 12
-               C38 6 34 5 28 5
-               V11C28 17 24 19 19 19
-               H12C8 19 6 22 6 27
-               V31C6 36 12 37 20 37Z"
-            fill="#9298a0"/>
+      <path d="M20 3                C9 3 8 6 8 12                V17H22V19H6                C2 19 2 24 2 28                C2 34 6 35 12 35                V29C12 23 16 21 21 21                H28C32 21 34 18 34 13                V9C34 4 28 3 20 3Z" fill="#e5e7eb"/>
+      <path d="M20 37                C31 37 32 34 32 28                V23H18V21H34                C38 21 38 16 38 12                C38 6 34 5 28 5                V11C28 17 24 19 19 19                H12C8 19 6 22 6 27                V31C6 36 12 37 20 37Z" fill="#9298a0"/>
       <circle cx="14" cy="9" r="2" fill="#171717"/>
       <circle cx="26" cy="31" r="2" fill="#171717"/>
     </g>
 
     <!-- JAVA -->
-    <g id="java-icon"
-       fill="none"
-       stroke="#e5e7eb"
-       stroke-width="2"
-       stroke-linecap="round">
+    <g id="java-icon" fill="none" stroke="#e5e7eb" stroke-width="2" stroke-linecap="round">
 
       <path d="M8 21H29L26 31H12Z"/>
       <path d="M29 22C39 20 39 29 27 28"/>
@@ -141,23 +89,12 @@
 
     <!-- NODE.JS -->
     <g id="node-icon">
-      <path d="M20 2L36 11V29L20 38L4 29V11Z"
-            fill="none"
-            stroke="#aeb4be"
-            stroke-width="2.5"/>
-      <text x="20" y="27"
-            text-anchor="middle"
-            font-size="18"
-            font-weight="700"
-            fill="#e5e7eb">JS</text>
+      <path d="M20 2L36 11V29L20 38L4 29V11Z" fill="none" stroke="#aeb4be" stroke-width="2.5"/>
+      <text x="20" y="27" text-anchor="middle" font-size="18" font-weight="700" fill="#e5e7eb">JS</text>
     </g>
 
     <!-- DATABASE -->
-    <g id="database-icon"
-       fill="none"
-       stroke="#e5e7eb"
-       stroke-width="2"
-       stroke-linejoin="round">
+    <g id="database-icon" fill="none" stroke="#e5e7eb" stroke-width="2" stroke-linejoin="round">
 
       <ellipse cx="20" cy="9" rx="14" ry="6"/>
       <path d="M6 9V30C6 38 34 38 34 30V9"/>
@@ -167,27 +104,14 @@
 
     <!-- MONGODB -->
     <g id="mongo-icon">
-      <path d="M20 2
-               C14 10 8 17 10 25
-               C12 32 17 34 20 36
-               C23 34 28 32 30 25
-               C32 17 26 10 20 2Z"
-            fill="#e5e7eb"/>
-      <path d="M20 3V39"
-            stroke="#9298a0"
-            stroke-width="2"/>
+      <path d="M20 2                C14 10 8 17 10 25                C12 32 17 34 20 36                C23 34 28 32 30 25                C32 17 26 10 20 2Z" fill="#e5e7eb"/>
+      <path d="M20 3V39" stroke="#9298a0" stroke-width="2"/>
     </g>
 
     <!-- GIT -->
     <g id="git-icon">
-      <rect x="6" y="6" width="28" height="28"
-            rx="4"
-            transform="rotate(45 20 20)"
-            fill="#aeb4be"/>
-      <g fill="none"
-         stroke="#171717"
-         stroke-width="2.5"
-         stroke-linecap="round">
+      <rect x="6" y="6" width="28" height="28" rx="4" transform="rotate(45 20 20)" fill="#aeb4be"/>
+      <g fill="none" stroke="#171717" stroke-width="2.5" stroke-linecap="round">
         <path d="M12 12L27 27M17 17V30"/>
       </g>
       <g fill="#171717">
@@ -198,12 +122,7 @@
     </g>
 
     <!-- GITHUB / REPOSITORY -->
-    <g id="repository-icon"
-       fill="none"
-       stroke="#e5e7eb"
-       stroke-width="2.2"
-       stroke-linecap="round"
-       stroke-linejoin="round">
+    <g id="repository-icon" fill="none" stroke="#e5e7eb" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
 
       <rect x="7" y="3" width="26" height="34" rx="3"/>
       <path d="M13 3V37M13 29H33"/>
@@ -214,12 +133,7 @@
     </g>
 
     <!-- LINUX / TERMINAL -->
-    <g id="terminal-icon"
-       fill="none"
-       stroke="#e5e7eb"
-       stroke-width="2.2"
-       stroke-linecap="round"
-       stroke-linejoin="round">
+    <g id="terminal-icon" fill="none" stroke="#e5e7eb" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
 
       <rect x="2" y="6" width="36" height="28" rx="4"/>
       <path d="M10 14L17 20L10 26"/>
@@ -228,10 +142,7 @@
     </g>
 
     <!-- APACHE / SERVER -->
-    <g id="server-icon"
-       fill="none"
-       stroke="#e5e7eb"
-       stroke-width="2">
+    <g id="server-icon" fill="none" stroke="#e5e7eb" stroke-width="2">
 
       <rect x="3" y="4" width="34" height="13" rx="3"/>
       <rect x="3" y="23" width="34" height="13" rx="3"/>
@@ -243,15 +154,24 @@
 
     <!-- VS CODE -->
     <g id="vscode-icon">
-      <path d="M29 2L39 7V33L29 38L13 25L6 31L1 26L9 20L1 14L6 9L13 15Z"
-            fill="#aeb4be"/>
-      <path d="M29 11L19 20L29 29Z"
-            fill="#171717"/>
-      <path d="M29 2V38L39 33V7Z"
-            fill="#e5e7eb"/>
+      <path d="M29 2L39 7V33L29 38L13 25L6 31L1 26L9 20L1 14L6 9L13 15Z" fill="#aeb4be"/>
+      <path d="M29 11L19 20L29 29Z" fill="#171717"/>
+      <path d="M29 2V38L39 33V7Z" fill="#e5e7eb"/>
     </g>
 
-  </defs>
+  <g id="card-4">
+      <rect width="218.75" height="94" rx="8" fill="url(#card-background)" stroke="#30302e"/>
+      <path d="M12 1H206.75" stroke="#aeb4be" stroke-opacity=".15"/>
+      <circle class="indicator" cx="203.75" cy="14" r="2" fill="#aeb4be"/>
+    </g>
+
+    <g id="card-3">
+      <rect width="296.6667" height="94" rx="8" fill="url(#card-background)" stroke="#30302e"/>
+      <path d="M12 1H284.6667" stroke="#aeb4be" stroke-opacity=".15"/>
+      <circle class="indicator" cx="281.6667" cy="14" r="2" fill="#aeb4be"/>
+    </g>
+
+    </defs>
 
   <style>
 
@@ -314,12 +234,6 @@
   </style>
 
   <!-- BACKGROUND -->
-  <rect x=".5" y=".5"
-        width="999" height="659"
-        rx="14"
-        fill="url(#background)"
-        stroke="#30302e"/>
-
   <!-- SECTION LABELS -->
   <g class="mono" font-size="11" fill="#a1a19d">
     <text x="40" y="34">02 / TECHNOLOGIES</text>
@@ -330,130 +244,113 @@
   <path d="M40 49H140" stroke="url(#line)"/>
 
   <!-- HEADING -->
-  <text x="40" y="94"
-        font-size="35"
-        font-weight="700"
-        fill="url(#silver)">
+  <text x="40" y="94" font-size="35" font-weight="700" fill="url(#silver)">
     Tools of the trade.
   </text>
 
-  <text x="40" y="120"
-        font-size="15"
-        fill="#a1a19d">
+  <text x="40" y="120" font-size="15" fill="#a1a19d">
     A selection of technologies and tools I work with.
   </text>
 
   <!-- FRONTEND -->
-  <text x="40" y="153"
-        class="mono"
-        font-size="11"
-        fill="#a1a19d">01 / FRONTEND</text>
+  <text x="40" y="153" class="mono" font-size="11" fill="#a1a19d">01 / FRONTEND</text>
 
-  <g transform="translate(40 165)">
+  <g transform="translate(40.0 165)">
     <g class="technology d1">
-      <use xlink:href="#card"/>
-      <use xlink:href="#html-icon" x="66" y="13"/>
-      <text class="tech-label" x="86" y="76">HTML5</text>
+      <use xlink:href="#card-4"/>
+      <use xlink:href="#html-icon" x="89.375" y="13"/>
+      <text class="tech-label" x="109.375" y="76">HTML5</text>
     </g>
   </g>
 
-  <g transform="translate(227 165)">
+  <g transform="translate(273.75 165)">
     <g class="technology d2">
-      <use xlink:href="#card"/>
-      <use xlink:href="#css-icon" x="66" y="13"/>
-      <text class="tech-label" x="86" y="76">CSS3</text>
+      <use xlink:href="#card-4"/>
+      <use xlink:href="#css-icon" x="89.375" y="13"/>
+      <text class="tech-label" x="109.375" y="76">CSS3</text>
     </g>
   </g>
 
-  <g transform="translate(414 165)">
+  <g transform="translate(507.5 165)">
     <g class="technology d3">
-      <use xlink:href="#card"/>
-      <use xlink:href="#js-icon" x="66" y="13"/>
-      <text class="tech-label" x="86" y="76">JavaScript</text>
+      <use xlink:href="#card-4"/>
+      <use xlink:href="#js-icon" x="89.375" y="13"/>
+      <text class="tech-label" x="109.375" y="76">JavaScript</text>
     </g>
   </g>
 
-  <g transform="translate(601 165)">
+  <g transform="translate(741.25 165)">
     <g class="technology d4">
-      <use xlink:href="#card"/>
-      <use xlink:href="#ts-icon" x="66" y="13"/>
-      <text class="tech-label" x="86" y="76">TypeScript</text>
+      <use xlink:href="#card-4"/>
+      <use xlink:href="#ts-icon" x="89.375" y="13"/>
+      <text class="tech-label" x="109.375" y="76">TypeScript</text>
     </g>
   </g>
 
   <!-- BACKEND -->
-  <text x="40" y="284"
-        class="mono"
-        font-size="11"
-        fill="#a1a19d">02 / BACKEND &amp; PROGRAMMING</text>
+  <text x="40" y="284" class="mono" font-size="11" fill="#a1a19d">02 / BACKEND &amp; PROGRAMMING</text>
 
-  <g transform="translate(40 296)">
+  <g transform="translate(40.0 296)">
     <g class="technology d2">
-      <use xlink:href="#card"/>
-      <use xlink:href="#php-icon" x="66" y="13"/>
-      <text class="tech-label" x="86" y="76">PHP</text>
+      <use xlink:href="#card-4"/>
+      <use xlink:href="#php-icon" x="89.375" y="13"/>
+      <text class="tech-label" x="109.375" y="76">PHP</text>
     </g>
   </g>
 
-  <g transform="translate(227 296)">
+  <g transform="translate(273.75 296)">
     <g class="technology d3">
-      <use xlink:href="#card"/>
-      <use xlink:href="#python-icon" x="66" y="13"/>
-      <text class="tech-label" x="86" y="76">Python</text>
+      <use xlink:href="#card-4"/>
+      <use xlink:href="#python-icon" x="89.375" y="13"/>
+      <text class="tech-label" x="109.375" y="76">Python</text>
     </g>
   </g>
 
-  <g transform="translate(414 296)">
+  <g transform="translate(507.5 296)">
     <g class="technology d4">
-      <use xlink:href="#card"/>
-      <use xlink:href="#java-icon" x="66" y="13"/>
-      <text class="tech-label" x="86" y="76">Java</text>
+      <use xlink:href="#card-4"/>
+      <use xlink:href="#java-icon" x="89.375" y="13"/>
+      <text class="tech-label" x="109.375" y="76">Java</text>
     </g>
   </g>
 
-  <g transform="translate(601 296)">
+  <g transform="translate(741.25 296)">
     <g class="technology d5">
-      <use xlink:href="#card"/>
-      <use xlink:href="#node-icon" x="66" y="13"/>
-      <text class="tech-label" x="86" y="76">Node.js</text>
+      <use xlink:href="#card-4"/>
+      <use xlink:href="#node-icon" x="89.375" y="13"/>
+      <text class="tech-label" x="109.375" y="76">Node.js</text>
     </g>
   </g>
 
   <!-- DATABASES -->
-  <text x="40" y="415"
-        class="mono"
-        font-size="11"
-        fill="#a1a19d">03 / DATABASES</text>
+  <text x="40" y="415" class="mono" font-size="11" fill="#a1a19d">03 / DATABASES</text>
 
-  <g transform="translate(40 427)">
+  <g transform="translate(40.0 427)">
     <g class="technology d3">
-      <use xlink:href="#card"/>
-      <use xlink:href="#database-icon" x="66" y="13"/>
-      <text class="tech-label" x="86" y="76">MySQL</text>
+      <use xlink:href="#card-3"/>
+      <use xlink:href="#database-icon" x="128.33333333333334" y="13"/>
+      <text class="tech-label" x="148.33333333333334" y="76">MySQL</text>
     </g>
   </g>
 
-  <g transform="translate(227 427)">
+  <g transform="translate(351.6666666666667 427)">
     <g class="technology d4">
-      <use xlink:href="#card"/>
-      <use xlink:href="#database-icon" x="66" y="13"/>
-      <text class="tech-label" x="86" y="76">PostgreSQL</text>
+      <use xlink:href="#card-3"/>
+      <use xlink:href="#database-icon" x="128.33333333333334" y="13"/>
+      <text class="tech-label" x="148.33333333333334" y="76">PostgreSQL</text>
     </g>
   </g>
 
-  <g transform="translate(414 427)">
+  <g transform="translate(663.3333333333334 427)">
     <g class="technology d5">
-      <use xlink:href="#card"/>
-      <use xlink:href="#mongo-icon" x="66" y="13"/>
-      <text class="tech-label" x="86" y="76">MongoDB</text>
+      <use xlink:href="#card-3"/>
+      <use xlink:href="#mongo-icon" x="128.33333333333334" y="13"/>
+      <text class="tech-label" x="148.33333333333334" y="76">MongoDB</text>
     </g>
   </g>
 
   <!-- TOOLS -->
-  <text x="40" y="546"
-        class="mono"
-        font-size="11"
-        fill="#a1a19d">04 / TOOLS &amp; INFRASTRUCTURE</text>
+  <text x="40" y="546" class="mono" font-size="11" fill="#a1a19d">04 / TOOLS &amp; INFRASTRUCTURE</text>
 
   <g transform="translate(40 558)">
     <g class="technology d4">
