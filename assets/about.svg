@@ -1,0 +1,275 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1000" height="340"
+     viewBox="0 0 1000 340"
+     role="img"
+     aria-labelledby="title description">
+
+  <title id="title">About Me</title>
+  <desc id="description">
+    Second-year Web Development student interested in software
+    engineering, cybersecurity and continuous learning.
+  </desc>
+
+  <defs>
+
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#171717"/>
+      <stop offset="100%" stop-color="#101010"/>
+    </linearGradient>
+
+    <linearGradient id="silver">
+      <stop offset="0%" stop-color="#f1f1ef"/>
+      <stop offset="100%" stop-color="#aeb4be"/>
+    </linearGradient>
+
+    <linearGradient id="line">
+      <stop offset="0%" stop-color="#aeb4be" stop-opacity=".8"/>
+      <stop offset="100%" stop-color="#30302e"/>
+    </linearGradient>
+
+  </defs>
+
+  <style>
+
+    text {
+      font-family: "Segoe UI", Arial, sans-serif;
+    }
+
+    .mono {
+      font-family: Consolas, monospace;
+      letter-spacing: 2px;
+    }
+
+    .content {
+      animation: appear 1.2s ease-out both;
+    }
+
+    .card-one {
+      animation: appear 1s .2s ease-out both;
+    }
+
+    .card-two {
+      animation: appear 1s .4s ease-out both;
+    }
+
+    .card-three {
+      animation: appear 1s .6s ease-out both;
+    }
+
+    .status {
+      animation: pulse 3s ease-in-out infinite;
+    }
+
+    @keyframes appear {
+      from {
+        opacity: 0;
+        transform: translateY(8px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes pulse {
+      0%, 100% {
+        opacity: .35;
+      }
+
+      50% {
+        opacity: 1;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      * {
+        animation: none !important;
+      }
+    }
+
+  </style>
+
+  <!-- BACKGROUND -->
+  <rect x=".5" y=".5"
+        width="999" height="339"
+        rx="14"
+        fill="url(#background)"
+        stroke="#30302e"/>
+
+  <!-- SECTION LABELS -->
+  <g class="mono"
+     font-size="11"
+     fill="#a1a19d">
+
+    <text x="40" y="34">01 / PROFILE</text>
+
+    <text x="960" y="34"
+          text-anchor="end">ABOUT ME</text>
+
+  </g>
+
+  <!-- TOP DIVIDER -->
+  <path d="M40 49H960"
+        stroke="#30302e"/>
+
+  <path d="M40 49H140"
+        stroke="url(#line)"/>
+
+  <!-- MAIN CONTENT -->
+  <g class="content">
+
+    <!-- HEADLINE -->
+    <text x="40" y="98"
+          font-size="35"
+          font-weight="700"
+          fill="url(#silver)">
+      Learning today.
+    </text>
+
+    <text x="40" y="137"
+          font-size="35"
+          font-weight="700"
+          fill="#a1a19d">
+      Building tomorrow.
+    </text>
+
+    <!-- DESCRIPTION -->
+    <g font-size="17" fill="#d1d1d1">
+
+      <text x="40" y="174">
+        Second-year Web Development student passionate about software engineering,
+      </text>
+
+      <text x="40" y="198">
+        cybersecurity, and technology.
+      </text>
+
+    </g>
+
+    <g font-size="15" fill="#a1a19d">
+
+      <text x="40" y="224">
+        Focused on building modern applications, exploring new technologies, and
+      </text>
+
+      <text x="40" y="245">
+        continuously improving my skills through personal projects.
+      </text>
+
+    </g>
+
+  </g>
+
+  <!-- DEVELOPMENT CARD -->
+  <g class="card-one">
+
+    <rect x="40" y="268"
+          width="296" height="48"
+          rx="7"
+          fill="#1c1c1c"
+          stroke="#30302e"/>
+
+    <g transform="translate(57 280)"
+       fill="none"
+       stroke="#aeb4be"
+       stroke-width="1.8"
+       stroke-linecap="round"
+       stroke-linejoin="round">
+
+      <path d="M7 5L0 12L7 19"/>
+      <path d="M17 5L24 12L17 19"/>
+      <path d="M15 2L9 22"/>
+
+    </g>
+
+    <text x="96" y="297"
+          font-size="14"
+          font-weight="600"
+          fill="#f1f1ef">
+      Development
+    </text>
+
+    <circle class="status"
+            cx="319" cy="292" r="2.5"
+            fill="#aeb4be"/>
+
+  </g>
+
+  <!-- CYBERSECURITY CARD -->
+  <g class="card-two">
+
+    <rect x="352" y="268"
+          width="296" height="48"
+          rx="7"
+          fill="#1c1c1c"
+          stroke="#30302e"/>
+
+    <g transform="translate(370 280)"
+       fill="none"
+       stroke="#aeb4be"
+       stroke-width="1.8"
+       stroke-linecap="round"
+       stroke-linejoin="round">
+
+      <path d="M12 1L22 5V12
+               C22 18 17 21 12 24
+               C7 21 2 18 2 12V5Z"/>
+
+      <path d="M7 12L10 15L17 8"/>
+
+    </g>
+
+    <text x="408" y="297"
+          font-size="14"
+          font-weight="600"
+          fill="#f1f1ef">
+      Cybersecurity
+    </text>
+
+    <circle class="status"
+            cx="631" cy="292" r="2.5"
+            fill="#aeb4be"/>
+
+  </g>
+
+  <!-- LEARNING CARD -->
+  <g class="card-three">
+
+    <rect x="664" y="268"
+          width="296" height="48"
+          rx="7"
+          fill="#1c1c1c"
+          stroke="#30302e"/>
+
+    <g transform="translate(682 280)"
+       fill="none"
+       stroke="#aeb4be"
+       stroke-width="1.8"
+       stroke-linecap="round"
+       stroke-linejoin="round">
+
+      <path d="M12 5
+               C8 1 4 1 1 3V20
+               C5 18 9 18 12 22
+               C15 18 19 18 23 20V3
+               C20 1 16 1 12 5Z"/>
+
+      <path d="M12 5V22"/>
+
+    </g>
+
+    <text x="720" y="297"
+          font-size="14"
+          font-weight="600"
+          fill="#f1f1ef">
+      Continuous learning
+    </text>
+
+    <circle class="status"
+            cx="943" cy="292" r="2.5"
+            fill="#aeb4be"/>
+
+  </g>
+
+</svg>

@@ -1,0 +1,426 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1000" height="360"
+     viewBox="0 0 1000 360"
+     role="img"
+     aria-labelledby="title description">
+
+  <title id="title">David García — Web Development Student</title>
+  <desc id="description">Turning ideas into code. Animated monochrome header.</desc>
+
+  <defs>
+
+    <!-- BACKGROUND -->
+    <radialGradient id="background" cx="50%" cy="28%" r="80%">
+      <stop offset="0%" stop-color="#242424"/>
+      <stop offset="55%" stop-color="#141414"/>
+      <stop offset="100%" stop-color="#101010"/>
+    </radialGradient>
+
+    <!-- SILVER -->
+    <linearGradient id="silver" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="45%" stop-color="#e5e7eb"/>
+      <stop offset="100%" stop-color="#aeb4be"/>
+    </linearGradient>
+
+    <!-- AMBIENT LIGHT -->
+    <radialGradient id="ambient">
+      <stop offset="0%" stop-color="#e5e7eb" stop-opacity=".12"/>
+      <stop offset="100%" stop-color="#e5e7eb" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- ORBIT -->
+    <linearGradient id="orbit">
+      <stop offset="0%" stop-color="#30302e"/>
+      <stop offset="50%" stop-color="#aeb4be"/>
+      <stop offset="100%" stop-color="#30302e"/>
+    </linearGradient>
+
+    <!-- GLOW -->
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <!-- GRID -->
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40"
+            fill="none"
+            stroke="#ffffff"
+            stroke-opacity=".025"/>
+    </pattern>
+
+    <!-- FRAME -->
+    <clipPath id="frame">
+      <rect width="1000" height="360" rx="14"/>
+    </clipPath>
+
+  </defs>
+
+  <style>
+
+    text {
+      font-family: "Segoe UI", Arial, sans-serif;
+    }
+
+    .mono {
+      font-family: Consolas, monospace;
+      letter-spacing: 2px;
+    }
+
+    .particle {
+      animation: twinkle 5s ease-in-out infinite;
+    }
+
+    .p2 { animation-delay: -1s; }
+    .p3 { animation-delay: -2s; }
+    .p4 { animation-delay: -3s; }
+    .p5 { animation-delay: -4s; }
+
+    .orbit-one {
+      transform-origin: 500px 125px;
+      animation: rotate 24s linear infinite;
+    }
+
+    .orbit-two {
+      transform-origin: 500px 125px;
+      animation: rotate 36s linear infinite reverse;
+    }
+
+    .logo {
+      animation: logo-entry 1.5s ease-out both;
+    }
+
+    .name {
+      animation: appear 1.2s .3s ease-out both;
+    }
+
+    .role {
+      animation: appear 1.2s .6s ease-out both;
+    }
+
+    .tagline {
+      animation: appear 1.2s .9s ease-out both;
+    }
+
+    .cursor {
+      animation: blink 1.2s steps(1) infinite;
+    }
+
+    .status {
+      animation: twinkle 3s ease-in-out infinite;
+    }
+
+    @keyframes rotate {
+      to {
+        transform: rotate(360deg);
+      }
+    }
+
+    @keyframes twinkle {
+      0%, 100% {
+        opacity: .25;
+      }
+
+      50% {
+        opacity: .95;
+      }
+    }
+
+    @keyframes appear {
+      from {
+        opacity: 0;
+        transform: translateY(10px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes logo-entry {
+      from {
+        opacity: 0;
+      }
+
+      to {
+        opacity: 1;
+      }
+    }
+
+    @keyframes blink {
+      0%, 100% {
+        opacity: 1;
+      }
+
+      50% {
+        opacity: 0;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      * {
+        animation: none !important;
+      }
+    }
+
+  </style>
+
+  <g clip-path="url(#frame)">
+
+    <!-- BACKGROUND -->
+    <rect width="1000"
+          height="360"
+          fill="url(#background)"/>
+
+    <rect width="1000"
+          height="360"
+          fill="url(#grid)"/>
+
+    <ellipse cx="500"
+             cy="125"
+             rx="340"
+             ry="210"
+             fill="url(#ambient)"/>
+
+    <!-- CORNER DETAILS -->
+    <g fill="none"
+       stroke="#aeb4be"
+       stroke-opacity=".5">
+
+      <path d="M20 48V20H48"/>
+      <path d="M952 20H980V48"/>
+      <path d="M20 312V340H48"/>
+      <path d="M952 340H980V312"/>
+
+    </g>
+
+    <!-- TOP LABELS -->
+    <g fill="#a1a19d"
+       font-size="10"
+       class="mono">
+
+      <text x="40" y="43">
+        DG / DEVELOPER PROFILE
+      </text>
+
+      <text x="960"
+            y="43"
+            text-anchor="end">
+        EST. 2025
+      </text>
+
+    </g>
+
+    <!-- PARTICLES -->
+    <g fill="#e5e7eb">
+
+      <circle class="particle" cx="90" cy="90" r="1.5"/>
+      <circle class="particle p2" cx="150" cy="160" r="1"/>
+      <circle class="particle p3" cx="215" cy="75" r="1.8"/>
+      <circle class="particle p4" cx="290" cy="130" r="1"/>
+      <circle class="particle p5" cx="340" cy="65" r="1.5"/>
+
+      <circle class="particle p2" cx="670" cy="65" r="1.5"/>
+      <circle class="particle p3" cx="720" cy="150" r="1"/>
+      <circle class="particle p4" cx="790" cy="85" r="1.8"/>
+      <circle class="particle p5" cx="850" cy="175" r="1"/>
+      <circle class="particle" cx="925" cy="110" r="1.5"/>
+
+      <circle class="particle p3" cx="105" cy="250" r="1"/>
+      <circle class="particle p4" cx="240" cy="285" r="1.5"/>
+      <circle class="particle p2" cx="760" cy="285" r="1.5"/>
+      <circle class="particle p5" cx="900" cy="245" r="1"/>
+
+    </g>
+
+    <!-- ORBITAL SYSTEM -->
+    <g fill="none">
+
+      <circle cx="500"
+              cy="125"
+              r="90"
+              stroke="#30302e"
+              stroke-dasharray="2 7"/>
+
+      <g class="orbit-one">
+
+        <ellipse cx="500"
+                 cy="125"
+                 rx="115"
+                 ry="62"
+                 transform="rotate(-25 500 125)"
+                 stroke="url(#orbit)"
+                 stroke-opacity=".6"/>
+
+        <circle cx="604.2"
+                cy="76.4"
+                r="3"
+                fill="#e5e7eb"
+                filter="url(#glow)"/>
+
+      </g>
+
+      <g class="orbit-two">
+
+        <ellipse cx="500"
+                 cy="125"
+                 rx="105"
+                 ry="70"
+                 transform="rotate(35 500 125)"
+                 stroke="#aeb4be"
+                 stroke-opacity=".25"/>
+
+        <circle cx="586"
+                cy="185.2"
+                r="2"
+                fill="#aeb4be"
+                filter="url(#glow)"/>
+
+      </g>
+
+      <circle cx="500"
+              cy="125"
+              r="67"
+              stroke="#aeb4be"
+              stroke-opacity=".12"/>
+
+    </g>
+
+    <!-- DG LOGO -->
+    <g class="logo">
+
+      <g transform="translate(435.8 59) scale(1.2)">
+
+        <!-- ORIGINAL D -->
+        <path
+          d="M12 18
+             H35
+             C52 18 62 29 62 44
+             C62 59 52 70 35 70
+             H12 Z
+             M28 32
+             V56
+             H35
+             C43 56 48 52 48 44
+             C48 36 43 32 35 32
+             Z"
+          fill="#f1f1ef"
+          fill-rule="evenodd"/>
+
+        <!-- IMPROVED G -->
+        <path
+          d="M94 44
+             L85 54
+             C81 50 77 48 72 48
+             C62 48 55 56 55 66
+             C55 76 62 83 72 83
+             H82
+             V73
+             H71
+             V61
+             H95
+             V89
+             C88 94 80 96 72 96
+             C55 96 42 83 42 66
+             C42 49 55 35 72 35
+             C81 35 88 38 94 44
+             Z"
+          fill="#f1f1ef"/>
+
+        <!-- ORIGINAL DIAGONAL SLASH -->
+        <path
+          d="M17 83
+             L87 14
+             L76 33
+             L28 78
+             Z"
+          fill="#aeb4be"/>
+
+      </g>
+
+    </g>
+
+    <!-- NAME -->
+    <g class="name">
+
+      <text x="500"
+            y="240"
+            text-anchor="middle"
+            font-size="43"
+            font-weight="700"
+            letter-spacing="5"
+            fill="url(#silver)">
+        DAVID GARCÍA
+      </text>
+
+    </g>
+
+    <!-- PROFESSIONAL ROLE -->
+    <g class="role">
+
+      <text x="500"
+            y="270"
+            text-anchor="middle"
+            font-size="13"
+            class="mono"
+            fill="#a1a19d">
+        WEB DEVELOPMENT STUDENT
+      </text>
+
+    </g>
+
+    <!-- TAGLINE -->
+    <g class="tagline">
+
+      <text x="500"
+            y="303"
+            text-anchor="middle"
+            font-size="18"
+            fill="#f1f1ef">Turning ideas into code.<tspan class="cursor" fill="#aeb4be">_</tspan></text>
+
+    </g>
+
+    <!-- BOTTOM DETAILS -->
+    <path d="M40 320H960"
+          stroke="#30302e"/>
+
+    <circle class="status"
+            cx="44"
+            cy="337"
+            r="3"
+            fill="#e5e7eb"
+            filter="url(#glow)"/>
+
+    <g class="mono"
+       font-size="9"
+       fill="#a1a19d">
+
+      <text x="56" y="340">
+        ALWAYS LEARNING
+      </text>
+
+      <text x="960"
+            y="340"
+            text-anchor="end">
+        BUILD · LEARN · REPEAT
+      </text>
+
+    </g>
+
+  </g>
+
+  <!-- OUTER BORDER -->
+  <rect x=".5"
+        y=".5"
+        width="999"
+        height="359"
+        rx="14"
+        fill="none"
+        stroke="#30302e"/>
+
+</svg>

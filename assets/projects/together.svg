@@ -1,0 +1,332 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1000" height="330"
+     viewBox="0 0 1000 330"
+     role="img"
+     aria-labelledby="title description">
+
+  <title id="title">Together</title>
+
+  <desc id="description">
+    A customizable progressive web application with 48 themes,
+    6 layouts, 12 effects, 3 languages and offline functionality.
+  </desc>
+
+  <defs>
+
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#202020"/>
+      <stop offset="60%" stop-color="#141414"/>
+      <stop offset="100%" stop-color="#101010"/>
+    </linearGradient>
+
+    <linearGradient id="silver">
+      <stop offset="0%" stop-color="#f1f1ef"/>
+      <stop offset="50%" stop-color="#e5e7eb"/>
+      <stop offset="100%" stop-color="#9298a0"/>
+    </linearGradient>
+
+    <linearGradient id="border">
+      <stop offset="0%" stop-color="#aeb4be" stop-opacity=".65"/>
+      <stop offset="50%" stop-color="#30302e"/>
+      <stop offset="100%" stop-color="#555555"/>
+    </linearGradient>
+
+    <radialGradient id="ambient">
+      <stop offset="0%" stop-color="#aeb4be" stop-opacity=".15"/>
+      <stop offset="100%" stop-color="#aeb4be" stop-opacity="0"/>
+    </radialGradient>
+
+    <pattern id="grid" width="30" height="30"
+             patternUnits="userSpaceOnUse">
+      <path d="M30 0H0V30"
+            fill="none"
+            stroke="#ffffff"
+            stroke-opacity=".025"/>
+    </pattern>
+
+    <clipPath id="frame">
+      <rect x="1" y="1"
+            width="998" height="328"
+            rx="14"/>
+    </clipPath>
+
+    <g id="stat-card">
+      <rect width="214" height="65"
+            rx="8"
+            fill="#1c1c1c"
+            stroke="#30302e"/>
+      <path d="M12 1H202"
+            stroke="#aeb4be"
+            stroke-opacity=".12"/>
+    </g>
+
+  </defs>
+
+  <style>
+
+    text {
+      font-family: "Segoe UI", Arial, sans-serif;
+    }
+
+    .mono {
+      font-family: Consolas, monospace;
+      letter-spacing: 2px;
+    }
+
+    .content {
+      animation: appear 1.2s ease-out both;
+    }
+
+    .orbit {
+      transform-origin: 820px 125px;
+      animation: rotate 24s linear infinite;
+    }
+
+    .infinity {
+      transform-origin: 820px 125px;
+      animation: breathe 4s ease-in-out infinite;
+    }
+
+    .ambient {
+      animation: glow 5s ease-in-out infinite;
+    }
+
+    .stat {
+      animation: appear 1s ease-out both;
+    }
+
+    .d1 { animation-delay: .15s; }
+    .d2 { animation-delay: .30s; }
+    .d3 { animation-delay: .45s; }
+    .d4 { animation-delay: .60s; }
+
+    .stat-number {
+      fill: url(#silver);
+      font-size: 26px;
+      font-weight: 700;
+      text-anchor: middle;
+    }
+
+    .stat-label {
+      fill: #a1a19d;
+      font-size: 11px;
+      letter-spacing: 1.5px;
+      text-anchor: middle;
+    }
+
+    @keyframes appear {
+      from {
+        opacity: 0;
+        transform: translateY(8px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes rotate {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+
+    @keyframes breathe {
+      0%, 100% {
+        transform: scale(1);
+        opacity: .8;
+      }
+
+      50% {
+        transform: scale(1.06);
+        opacity: 1;
+      }
+    }
+
+    @keyframes glow {
+      0%, 100% { opacity: .5; }
+      50% { opacity: 1; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      * {
+        animation: none !important;
+      }
+    }
+
+  </style>
+
+  <!-- BACKGROUND -->
+  <rect x=".5" y=".5"
+        width="999" height="329"
+        rx="14"
+        fill="url(#background)"
+        stroke="url(#border)"/>
+
+  <g clip-path="url(#frame)">
+
+    <rect width="1000" height="330"
+          fill="url(#grid)"/>
+
+    <circle class="ambient"
+            cx="820" cy="125" r="160"
+            fill="url(#ambient)"/>
+
+  </g>
+
+  <!-- TOP LABELS -->
+  <g class="mono"
+     font-size="11"
+     fill="#aeb4be">
+
+    <text x="40" y="34">01 / FEATURED PROJECT</text>
+
+    <text x="960" y="34"
+          text-anchor="end">V1.0.0</text>
+
+  </g>
+
+  <path d="M40 49H960" stroke="#30302e"/>
+
+  <!-- MAIN CONTENT -->
+  <g class="content">
+
+    <text x="40" y="98"
+          font-size="42"
+          font-weight="700"
+          fill="url(#silver)">
+      Together
+    </text>
+
+    <text x="40" y="124"
+          class="mono"
+          font-size="11"
+          fill="#aeb4be">
+      PROGRESSIVE WEB APPLICATION
+    </text>
+
+    <g font-size="16" fill="#d1d1d1">
+
+      <text x="40" y="157">
+        A customizable PWA featuring relationship milestones,
+      </text>
+
+      <text x="40" y="180">
+        animated themes, multilingual support, event reminders
+      </text>
+
+      <text x="40" y="203">
+        and offline functionality.
+      </text>
+
+    </g>
+
+  </g>
+
+  <!-- ORBITAL DECORATION -->
+  <circle cx="820" cy="125" r="65"
+          fill="none"
+          stroke="#30302e"/>
+
+  <circle cx="820" cy="125" r="54"
+          fill="none"
+          stroke="#aeb4be"
+          stroke-opacity=".25"
+          stroke-dasharray="3 7"/>
+
+  <g class="orbit">
+
+    <ellipse cx="820" cy="125"
+             rx="85" ry="38"
+             transform="rotate(-25 820 125)"
+             fill="none"
+             stroke="#aeb4be"
+             stroke-opacity=".35"/>
+
+    <circle cx="897" cy="89" r="3"
+            fill="#e5e7eb"/>
+
+  </g>
+
+  <!-- INFINITY SYMBOL -->
+  <g class="infinity">
+
+    <path d="M820 125
+             C798 87 767 103 773 130
+             C780 158 805 147 820 125
+             C842 87 873 103 867 130
+             C860 158 835 147 820 125Z"
+          fill="none"
+          stroke="url(#silver)"
+          stroke-width="5"
+          stroke-linecap="round"
+          stroke-linejoin="round"/>
+
+  </g>
+
+  <!-- STATISTICS -->
+  <g transform="translate(40 220)">
+    <g class="stat d1">
+      <use href="#stat-card"/>
+      <text class="stat-number" x="107" y="30">48</text>
+      <text class="stat-label" x="107" y="49">THEMES</text>
+    </g>
+  </g>
+
+  <g transform="translate(275 220)">
+    <g class="stat d2">
+      <use href="#stat-card"/>
+      <text class="stat-number" x="107" y="30">06</text>
+      <text class="stat-label" x="107" y="49">LAYOUTS</text>
+    </g>
+  </g>
+
+  <g transform="translate(510 220)">
+    <g class="stat d3">
+      <use href="#stat-card"/>
+      <text class="stat-number" x="107" y="30">12</text>
+      <text class="stat-label" x="107" y="49">EFFECTS</text>
+    </g>
+  </g>
+
+  <g transform="translate(745 220)">
+    <g class="stat d4">
+      <use href="#stat-card"/>
+      <text class="stat-number" x="107" y="30">03</text>
+      <text class="stat-label" x="107" y="49">LANGUAGES</text>
+    </g>
+  </g>
+
+  <!-- FOOTER -->
+  <path d="M40 298H960" stroke="#30302e"/>
+
+  <text x="40" y="317"
+        class="mono"
+        font-size="10"
+        fill="#aeb4be">
+    HTML · CSS · JAVASCRIPT · PWA · I18N
+  </text>
+
+  <!-- PRIVATE REPOSITORY -->
+  <g transform="translate(815 305)"
+     fill="none"
+     stroke="#a1a19d"
+     stroke-width="1.3"
+     stroke-linecap="round">
+
+    <rect x="1" y="5"
+          width="10" height="8"
+          rx="2"/>
+
+    <path d="M3 5V3A3 3 0 0 1 9 3V5"/>
+
+  </g>
+
+  <text x="960" y="317"
+        text-anchor="end"
+        font-size="11"
+        fill="#a1a19d">
+    Private repository
+  </text>
+
+</svg>
