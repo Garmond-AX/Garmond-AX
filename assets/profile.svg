@@ -1,0 +1,1204 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="2180" viewBox="0 0 1000 2180" role="img" aria-label="About Me, Tech Stack, Featured Projects and Footer"><svg width="1000" height="340" viewBox="0 0 1000 340" role="img" aria-labelledby="s0-title s0-description" x="0" y="0" id="section0">
+
+  <rect width="1000" height="340" fill="#141414"/><title id="s0-title">About Me</title>
+  <desc id="s0-description">
+    Second-year Web Development student interested in software
+    engineering, cybersecurity and continuous learning.
+  </desc>
+
+  <defs>
+
+    <linearGradient id="s0-background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#171717"/>
+      <stop offset="100%" stop-color="#101010"/>
+    </linearGradient>
+
+    <linearGradient id="s0-silver">
+      <stop offset="0%" stop-color="#f1f1ef"/>
+      <stop offset="100%" stop-color="#aeb4be"/>
+    </linearGradient>
+
+    <linearGradient id="s0-line">
+      <stop offset="0%" stop-color="#aeb4be" stop-opacity=".8"/>
+      <stop offset="100%" stop-color="#30302e"/>
+    </linearGradient>
+
+  </defs>
+
+  <style>
+
+    #section0 text {
+      font-family: "Segoe UI", Arial, sans-serif;
+    }
+
+    .s0-mono {
+      font-family: Consolas, monospace;
+      letter-spacing: 2px;
+    }
+
+    .s0-content {
+      animation: s0-appear 1.2s ease-out both;
+    }
+
+    .s0-card-one {
+      animation: s0-appear 1s .2s ease-out both;
+    }
+
+    .s0-card-two {
+      animation: s0-appear 1s .4s ease-out both;
+    }
+
+    .s0-card-three {
+      animation: s0-appear 1s .6s ease-out both;
+    }
+
+    .s0-status {
+      animation: s0-pulse 3s ease-in-out infinite;
+    }
+
+    @keyframes s0-appear {
+      from {
+        opacity: 0;
+        transform: translateY(8px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes s0-pulse {
+      0%, 100% {
+        opacity: .35;
+      }
+
+      50% {
+        opacity: 1;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      * {
+        animation: none !important;
+      }
+    }
+
+  </style>
+
+  <!-- BACKGROUND -->
+  <!-- SECTION LABELS -->
+  <g class="s0-mono" font-size="11" fill="#a1a19d">
+
+    <text x="40" y="34">01 / PROFILE</text>
+
+    <text x="960" y="34" text-anchor="end">ABOUT ME</text>
+
+  </g>
+
+  <!-- TOP DIVIDER -->
+  <path d="M40 49H960" stroke="#30302e"/>
+
+  <path d="M40 49H140" stroke="url(#s0-line)"/>
+
+  <!-- MAIN CONTENT -->
+  <g class="s0-content">
+
+    <!-- HEADLINE -->
+    <text x="40" y="98" font-size="35" font-weight="700" fill="url(#s0-silver)">
+      Learning today.
+    </text>
+
+    <text x="40" y="137" font-size="35" font-weight="700" fill="#a1a19d">
+      Building tomorrow.
+    </text>
+
+    <!-- DESCRIPTION -->
+    <g font-size="17" fill="#d1d1d1">
+
+      <text x="40" y="174">
+        Second-year Web Development student passionate about software engineering,
+      </text>
+
+      <text x="40" y="198">
+        cybersecurity, and technology.
+      </text>
+
+    </g>
+
+    <g font-size="15" fill="#a1a19d">
+
+      <text x="40" y="224">
+        Focused on building modern applications, exploring new technologies, and
+      </text>
+
+      <text x="40" y="245">
+        continuously improving my skills through personal projects.
+      </text>
+
+    </g>
+
+  </g>
+
+  <!-- DEVELOPMENT CARD -->
+  <g class="s0-card-one">
+
+    <rect x="40" y="268" width="296" height="48" rx="7" fill="#1c1c1c" stroke="#30302e"/>
+
+    <g transform="translate(57 280)" fill="none" stroke="#aeb4be" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+
+      <path d="M7 5L0 12L7 19"/>
+      <path d="M17 5L24 12L17 19"/>
+      <path d="M15 2L9 22"/>
+
+    </g>
+
+    <text x="96" y="297" font-size="14" font-weight="600" fill="#f1f1ef">
+      Development
+    </text>
+
+    <circle class="s0-status" cx="319" cy="292" r="2.5" fill="#aeb4be"/>
+
+  </g>
+
+  <!-- CYBERSECURITY CARD -->
+  <g class="s0-card-two">
+
+    <rect x="352" y="268" width="296" height="48" rx="7" fill="#1c1c1c" stroke="#30302e"/>
+
+    <g transform="translate(370 280)" fill="none" stroke="#aeb4be" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+
+      <path d="M12 1L22 5V12                C22 18 17 21 12 24                C7 21 2 18 2 12V5Z"/>
+
+      <path d="M7 12L10 15L17 8"/>
+
+    </g>
+
+    <text x="408" y="297" font-size="14" font-weight="600" fill="#f1f1ef">
+      Cybersecurity
+    </text>
+
+    <circle class="s0-status" cx="631" cy="292" r="2.5" fill="#aeb4be"/>
+
+  </g>
+
+  <!-- LEARNING CARD -->
+  <g class="s0-card-three">
+
+    <rect x="664" y="268" width="296" height="48" rx="7" fill="#1c1c1c" stroke="#30302e"/>
+
+    <g transform="translate(682 280)" fill="none" stroke="#aeb4be" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+
+      <path d="M12 5                C8 1 4 1 1 3V20                C5 18 9 18 12 22                C15 18 19 18 23 20V3                C20 1 16 1 12 5Z"/>
+
+      <path d="M12 5V22"/>
+
+    </g>
+
+    <text x="720" y="297" font-size="14" font-weight="600" fill="#f1f1ef">
+      Continuous learning
+    </text>
+
+    <circle class="s0-status" cx="943" cy="292" r="2.5" fill="#aeb4be"/>
+
+  </g>
+
+</svg><svg width="1000" height="680" viewBox="0 0 1000 680" role="img" aria-labelledby="s1-title s1-description" x="0" y="340" id="section1">
+
+  <rect width="1000" height="680" fill="#141414"/><title id="s1-title">Tech Stack</title>
+  <desc id="s1-description">
+    Frontend, backend, programming languages, databases,
+    development tools and infrastructure.
+  </desc>
+
+  <defs>
+
+    <linearGradient id="s1-background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#171717"/>
+      <stop offset="100%" stop-color="#101010"/>
+    </linearGradient>
+
+    <linearGradient id="s1-silver">
+      <stop offset="0%" stop-color="#f1f1ef"/>
+      <stop offset="100%" stop-color="#aeb4be"/>
+    </linearGradient>
+
+    <linearGradient id="s1-card-background" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#202020"/>
+      <stop offset="100%" stop-color="#171717"/>
+    </linearGradient>
+
+    <linearGradient id="s1-line">
+      <stop offset="0%" stop-color="#aeb4be" stop-opacity=".8"/>
+      <stop offset="100%" stop-color="#30302e"/>
+    </linearGradient>
+
+    <!-- REUSABLE CARD -->
+    <g id="s1-card">
+      <rect width="172" height="94" rx="8" fill="url(#s1-card-background)" stroke="#30302e"/>
+      <path d="M12 1H160" stroke="#aeb4be" stroke-opacity=".15"/>
+      <circle class="s1-indicator" cx="157" cy="14" r="2" fill="#aeb4be"/>
+    </g>
+
+    <!-- HTML5 -->
+    <g id="s1-html-icon">
+      <path d="M5 3H35L32 34L20 38L8 34Z" fill="#aeb4be"/>
+      <path d="M20 6H32L29 32L20 35Z" fill="#e5e7eb"/>
+      <path d="M12 11H28L27.5 15H16.5L17 19H27L26 28L20 30L14 28L13.5 23H18L18.3 25L20 26L22.5 25L23 23H13Z" fill="#171717"/>
+    </g>
+
+    <!-- CSS3 -->
+    <g id="s1-css-icon">
+      <path d="M5 3H35L32 34L20 38L8 34Z" fill="#aeb4be"/>
+      <path d="M20 6H32L29 32L20 35Z" fill="#e5e7eb"/>
+      <path d="M12 11H28L27 15L17 19H26.5L25.5 28L20 30L14 28L13.5 23H18L18.3 25L20 26L22 25L22.5 23H13L12.5 19L22 15H12Z" fill="#171717"/>
+    </g>
+
+    <!-- JAVASCRIPT -->
+    <g id="s1-js-icon">
+      <rect x="3" y="3" width="34" height="34" rx="3" fill="#e5e7eb"/>
+      <text x="20" y="29" text-anchor="middle" font-size="21" font-weight="700" fill="#171717">JS</text>
+    </g>
+
+    <!-- TYPESCRIPT -->
+    <g id="s1-ts-icon">
+      <rect x="3" y="3" width="34" height="34" rx="3" fill="#aeb4be"/>
+      <text x="20" y="29" text-anchor="middle" font-size="21" font-weight="700" fill="#171717">TS</text>
+    </g>
+
+    <!-- PHP -->
+    <g id="s1-php-icon">
+      <ellipse cx="20" cy="20" rx="19" ry="12" fill="#aeb4be"/>
+      <text x="20" y="24" text-anchor="middle" font-size="14" font-weight="700" font-style="italic" fill="#171717">php</text>
+    </g>
+
+    <!-- PYTHON -->
+    <g id="s1-python-icon">
+      <path d="M20 3                C9 3 8 6 8 12                V17H22V19H6                C2 19 2 24 2 28                C2 34 6 35 12 35                V29C12 23 16 21 21 21                H28C32 21 34 18 34 13                V9C34 4 28 3 20 3Z" fill="#e5e7eb"/>
+      <path d="M20 37                C31 37 32 34 32 28                V23H18V21H34                C38 21 38 16 38 12                C38 6 34 5 28 5                V11C28 17 24 19 19 19                H12C8 19 6 22 6 27                V31C6 36 12 37 20 37Z" fill="#9298a0"/>
+      <circle cx="14" cy="9" r="2" fill="#171717"/>
+      <circle cx="26" cy="31" r="2" fill="#171717"/>
+    </g>
+
+    <!-- JAVA -->
+    <g id="s1-java-icon" fill="none" stroke="#e5e7eb" stroke-width="2" stroke-linecap="round">
+
+      <path d="M8 21H29L26 31H12Z"/>
+      <path d="M29 22C39 20 39 29 27 28"/>
+      <path d="M5 34C12 38 29 38 35 34"/>
+      <path d="M18 17C9 10 29 8 21 2"/>
+      <path d="M24 18C17 12 33 11 28 6"/>
+
+    </g>
+
+    <!-- NODE.JS -->
+    <g id="s1-node-icon">
+      <path d="M20 2L36 11V29L20 38L4 29V11Z" fill="none" stroke="#aeb4be" stroke-width="2.5"/>
+      <text x="20" y="27" text-anchor="middle" font-size="18" font-weight="700" fill="#e5e7eb">JS</text>
+    </g>
+
+    <!-- DATABASE -->
+    <g id="s1-database-icon" fill="none" stroke="#e5e7eb" stroke-width="2" stroke-linejoin="round">
+
+      <ellipse cx="20" cy="9" rx="14" ry="6"/>
+      <path d="M6 9V30C6 38 34 38 34 30V9"/>
+      <path d="M6 19C6 27 34 27 34 19"/>
+
+    </g>
+
+    <!-- MONGODB -->
+    <g id="s1-mongo-icon">
+      <path d="M20 2                C14 10 8 17 10 25                C12 32 17 34 20 36                C23 34 28 32 30 25                C32 17 26 10 20 2Z" fill="#e5e7eb"/>
+      <path d="M20 3V39" stroke="#9298a0" stroke-width="2"/>
+    </g>
+
+    <!-- GIT -->
+    <g id="s1-git-icon">
+      <rect x="6" y="6" width="28" height="28" rx="4" transform="rotate(45 20 20)" fill="#aeb4be"/>
+      <g fill="none" stroke="#171717" stroke-width="2.5" stroke-linecap="round">
+        <path d="M12 12L27 27M17 17V30"/>
+      </g>
+      <g fill="#171717">
+        <circle cx="12" cy="12" r="3.5"/>
+        <circle cx="27" cy="27" r="3.5"/>
+        <circle cx="17" cy="30" r="3.5"/>
+      </g>
+    </g>
+
+    <!-- GITHUB / REPOSITORY -->
+    <g id="s1-repository-icon" fill="none" stroke="#e5e7eb" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+
+      <rect x="7" y="3" width="26" height="34" rx="3"/>
+      <path d="M13 3V37M13 29H33"/>
+      <path d="M20 10L17 14L20 18"/>
+      <path d="M26 10L29 14L26 18"/>
+      <path d="M24 8L22 20"/>
+
+    </g>
+
+    <!-- LINUX / TERMINAL -->
+    <g id="s1-terminal-icon" fill="none" stroke="#e5e7eb" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+
+      <rect x="2" y="6" width="36" height="28" rx="4"/>
+      <path d="M10 14L17 20L10 26"/>
+      <path d="M22 26H30"/>
+
+    </g>
+
+    <!-- APACHE / SERVER -->
+    <g id="s1-server-icon" fill="none" stroke="#e5e7eb" stroke-width="2">
+
+      <rect x="3" y="4" width="34" height="13" rx="3"/>
+      <rect x="3" y="23" width="34" height="13" rx="3"/>
+      <circle cx="10" cy="10.5" r="1.5" fill="#aeb4be"/>
+      <circle cx="10" cy="29.5" r="1.5" fill="#aeb4be"/>
+      <path d="M23 10.5H31M23 29.5H31"/>
+
+    </g>
+
+    <!-- VS CODE -->
+    <g id="s1-vscode-icon">
+      <path d="M29 2L39 7V33L29 38L13 25L6 31L1 26L9 20L1 14L6 9L13 15Z" fill="#aeb4be"/>
+      <path d="M29 11L19 20L29 29Z" fill="#171717"/>
+      <path d="M29 2V38L39 33V7Z" fill="#e5e7eb"/>
+    </g>
+
+  <g id="s1-card-4">
+      <rect width="218.75" height="94" rx="8" fill="url(#s1-card-background)" stroke="#30302e"/>
+      <path d="M12 1H206.75" stroke="#aeb4be" stroke-opacity=".15"/>
+      <circle class="s1-indicator" cx="203.75" cy="14" r="2" fill="#aeb4be"/>
+    </g>
+
+    <g id="s1-card-3">
+      <rect width="296.6667" height="94" rx="8" fill="url(#s1-card-background)" stroke="#30302e"/>
+      <path d="M12 1H284.6667" stroke="#aeb4be" stroke-opacity=".15"/>
+      <circle class="s1-indicator" cx="281.6667" cy="14" r="2" fill="#aeb4be"/>
+    </g>
+
+    </defs>
+
+  <style>
+
+    #section1 text {
+      font-family: "Segoe UI", Arial, sans-serif;
+    }
+
+    .s1-mono {
+      font-family: Consolas, monospace;
+      letter-spacing: 2px;
+    }
+
+    .s1-technology {
+      animation: s1-appear 1s ease-out both;
+    }
+
+    .s1-d1 { animation-delay: .1s; }
+    .s1-d2 { animation-delay: .2s; }
+    .s1-d3 { animation-delay: .3s; }
+    .s1-d4 { animation-delay: .4s; }
+    .s1-d5 { animation-delay: .5s; }
+    .s1-d6 { animation-delay: .6s; }
+    .s1-d7 { animation-delay: .7s; }
+    .s1-d8 { animation-delay: .8s; }
+
+    .s1-indicator {
+      animation: s1-pulse 4s ease-in-out infinite;
+    }
+
+    .s1-tech-label {
+      fill: #f1f1ef;
+      font-size: 13px;
+      font-weight: 600;
+      text-anchor: middle;
+    }
+
+    @keyframes s1-appear {
+      from {
+        opacity: 0;
+        transform: translateY(8px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes s1-pulse {
+      0%, 100% { opacity: .25; }
+      50% { opacity: 1; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      * {
+        animation: none !important;
+      }
+    }
+
+  </style>
+
+  <!-- BACKGROUND -->
+  <!-- SECTION LABELS -->
+  <g class="s1-mono" font-size="11" fill="#a1a19d">
+    <text x="40" y="34">02 / TECHNOLOGIES</text>
+    <text x="960" y="34" text-anchor="end">TECH STACK</text>
+  </g>
+
+  <path d="M40 49H960" stroke="#30302e"/>
+  <path d="M40 49H140" stroke="url(#s1-line)"/>
+
+  <!-- HEADING -->
+  <text x="40" y="94" font-size="35" font-weight="700" fill="url(#s1-silver)">
+    Tools of the trade.
+  </text>
+
+  <text x="40" y="120" font-size="15" fill="#a1a19d">
+    A selection of technologies and tools I work with.
+  </text>
+
+  <!-- FRONTEND -->
+  <text x="40" y="153" class="s1-mono" font-size="11" fill="#a1a19d">01 / FRONTEND</text>
+
+  <g transform="translate(40.0 165)">
+    <g class="s1-technology s1-d1">
+      <use xlink:href="#s1-card-4"/>
+      <use xlink:href="#s1-html-icon" x="89.375" y="13"/>
+      <text class="s1-tech-label" x="109.375" y="76">HTML5</text>
+    </g>
+  </g>
+
+  <g transform="translate(273.75 165)">
+    <g class="s1-technology s1-d2">
+      <use xlink:href="#s1-card-4"/>
+      <use xlink:href="#s1-css-icon" x="89.375" y="13"/>
+      <text class="s1-tech-label" x="109.375" y="76">CSS3</text>
+    </g>
+  </g>
+
+  <g transform="translate(507.5 165)">
+    <g class="s1-technology s1-d3">
+      <use xlink:href="#s1-card-4"/>
+      <use xlink:href="#s1-js-icon" x="89.375" y="13"/>
+      <text class="s1-tech-label" x="109.375" y="76">JavaScript</text>
+    </g>
+  </g>
+
+  <g transform="translate(741.25 165)">
+    <g class="s1-technology s1-d4">
+      <use xlink:href="#s1-card-4"/>
+      <use xlink:href="#s1-ts-icon" x="89.375" y="13"/>
+      <text class="s1-tech-label" x="109.375" y="76">TypeScript</text>
+    </g>
+  </g>
+
+  <!-- BACKEND -->
+  <text x="40" y="284" class="s1-mono" font-size="11" fill="#a1a19d">02 / BACKEND &amp; PROGRAMMING</text>
+
+  <g transform="translate(40.0 296)">
+    <g class="s1-technology s1-d2">
+      <use xlink:href="#s1-card-4"/>
+      <use xlink:href="#s1-php-icon" x="89.375" y="13"/>
+      <text class="s1-tech-label" x="109.375" y="76">PHP</text>
+    </g>
+  </g>
+
+  <g transform="translate(273.75 296)">
+    <g class="s1-technology s1-d3">
+      <use xlink:href="#s1-card-4"/>
+      <use xlink:href="#s1-python-icon" x="89.375" y="13"/>
+      <text class="s1-tech-label" x="109.375" y="76">Python</text>
+    </g>
+  </g>
+
+  <g transform="translate(507.5 296)">
+    <g class="s1-technology s1-d4">
+      <use xlink:href="#s1-card-4"/>
+      <use xlink:href="#s1-java-icon" x="89.375" y="13"/>
+      <text class="s1-tech-label" x="109.375" y="76">Java</text>
+    </g>
+  </g>
+
+  <g transform="translate(741.25 296)">
+    <g class="s1-technology s1-d5">
+      <use xlink:href="#s1-card-4"/>
+      <use xlink:href="#s1-node-icon" x="89.375" y="13"/>
+      <text class="s1-tech-label" x="109.375" y="76">Node.js</text>
+    </g>
+  </g>
+
+  <!-- DATABASES -->
+  <text x="40" y="415" class="s1-mono" font-size="11" fill="#a1a19d">03 / DATABASES</text>
+
+  <g transform="translate(40.0 427)">
+    <g class="s1-technology s1-d3">
+      <use xlink:href="#s1-card-3"/>
+      <use xlink:href="#s1-database-icon" x="128.33333333333334" y="13"/>
+      <text class="s1-tech-label" x="148.33333333333334" y="76">MySQL</text>
+    </g>
+  </g>
+
+  <g transform="translate(351.6666666666667 427)">
+    <g class="s1-technology s1-d4">
+      <use xlink:href="#s1-card-3"/>
+      <use xlink:href="#s1-database-icon" x="128.33333333333334" y="13"/>
+      <text class="s1-tech-label" x="148.33333333333334" y="76">PostgreSQL</text>
+    </g>
+  </g>
+
+  <g transform="translate(663.3333333333334 427)">
+    <g class="s1-technology s1-d5">
+      <use xlink:href="#s1-card-3"/>
+      <use xlink:href="#s1-mongo-icon" x="128.33333333333334" y="13"/>
+      <text class="s1-tech-label" x="148.33333333333334" y="76">MongoDB</text>
+    </g>
+  </g>
+
+  <!-- TOOLS -->
+  <text x="40" y="546" class="s1-mono" font-size="11" fill="#a1a19d">04 / TOOLS &amp; INFRASTRUCTURE</text>
+
+  <g transform="translate(40 558)">
+    <g class="s1-technology s1-d4">
+      <use xlink:href="#s1-card"/>
+      <use xlink:href="#s1-git-icon" x="66" y="13"/>
+      <text class="s1-tech-label" x="86" y="76">Git</text>
+    </g>
+  </g>
+
+  <g transform="translate(227 558)">
+    <g class="s1-technology s1-d5">
+      <use xlink:href="#s1-card"/>
+      <use xlink:href="#s1-repository-icon" x="66" y="13"/>
+      <text class="s1-tech-label" x="86" y="76">GitHub</text>
+    </g>
+  </g>
+
+  <g transform="translate(414 558)">
+    <g class="s1-technology s1-d6">
+      <use xlink:href="#s1-card"/>
+      <use xlink:href="#s1-terminal-icon" x="66" y="13"/>
+      <text class="s1-tech-label" x="86" y="76">Linux</text>
+    </g>
+  </g>
+
+  <g transform="translate(601 558)">
+    <g class="s1-technology s1-d7">
+      <use xlink:href="#s1-card"/>
+      <use xlink:href="#s1-server-icon" x="66" y="13"/>
+      <text class="s1-tech-label" x="86" y="76">Apache</text>
+    </g>
+  </g>
+
+  <g transform="translate(788 558)">
+    <g class="s1-technology s1-d8">
+      <use xlink:href="#s1-card"/>
+      <use xlink:href="#s1-vscode-icon" x="66" y="13"/>
+      <text class="s1-tech-label" x="86" y="76">VS Code</text>
+    </g>
+  </g>
+
+</svg><svg width="1000" height="150" viewBox="0 0 1000 150" role="img" aria-label="Featured Projects" x="0" y="1020" id="section2">
+
+  <rect width="1000" height="150" fill="#141414"/><defs>
+
+    <linearGradient id="s2-background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#171717"/>
+      <stop offset="100%" stop-color="#101010"/>
+    </linearGradient>
+
+    <linearGradient id="s2-silver">
+      <stop offset="0%" stop-color="#f1f1ef"/>
+      <stop offset="100%" stop-color="#aeb4be"/>
+    </linearGradient>
+
+    <linearGradient id="s2-line">
+      <stop offset="0%" stop-color="#aeb4be" stop-opacity=".8"/>
+      <stop offset="100%" stop-color="#30302e"/>
+    </linearGradient>
+
+  </defs>
+
+  <style>
+
+    #section2 text {
+      font-family: "Segoe UI", Arial, sans-serif;
+    }
+
+    .s2-mono {
+      font-family: Consolas, monospace;
+      letter-spacing: 2px;
+    }
+
+    .s2-content {
+      animation: s2-appear 1.2s ease-out both;
+    }
+
+    @keyframes s2-appear {
+      from {
+        opacity: 0;
+        transform: translateY(8px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      * {
+        animation: none !important;
+      }
+    }
+
+  </style>
+
+  <!-- BACKGROUND -->
+  <!-- SECTION LABELS -->
+  <g class="s2-mono" font-size="11" fill="#a1a19d">
+
+    <text x="40" y="34">03 / WORK</text>
+
+    <text x="960" y="34" text-anchor="end">FEATURED PROJECTS</text>
+
+  </g>
+
+  <!-- DIVIDER -->
+  <path d="M40 49H960" stroke="#30302e"/>
+  <path d="M40 49H140" stroke="url(#s2-line)"/>
+
+  <!-- CONTENT -->
+  <g class="s2-content">
+
+    <text x="40" y="94" font-size="35" font-weight="700" fill="url(#s2-silver)">
+      From ideas to reality.
+    </text>
+
+    <text x="40" y="122" font-size="15" fill="#a1a19d">
+      A selection of my personal development projects.
+    </text>
+
+  </g>
+
+</svg><svg width="1000" height="330" viewBox="0 0 1000 330" x="0" y="1170" id="section3"><rect width="1000" height="330" fill="#141414"/><svg width="920" height="304" viewBox="0 0 1000 330" role="img" aria-labelledby="s3-title s3-description" x="40" y="0">
+
+  <title id="s3-title">Together</title>
+
+  <desc id="s3-description">
+    A customizable progressive web application with 48 themes,
+    6 layouts, 12 effects, 3 languages and offline functionality.
+  </desc>
+
+  <defs>
+
+    <linearGradient id="s3-background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#202020"/>
+      <stop offset="60%" stop-color="#141414"/>
+      <stop offset="100%" stop-color="#101010"/>
+    </linearGradient>
+
+    <linearGradient id="s3-silver">
+      <stop offset="0%" stop-color="#f1f1ef"/>
+      <stop offset="50%" stop-color="#e5e7eb"/>
+      <stop offset="100%" stop-color="#9298a0"/>
+    </linearGradient>
+
+    <linearGradient id="s3-border">
+      <stop offset="0%" stop-color="#aeb4be" stop-opacity=".65"/>
+      <stop offset="50%" stop-color="#30302e"/>
+      <stop offset="100%" stop-color="#555555"/>
+    </linearGradient>
+
+    <radialGradient id="s3-ambient">
+      <stop offset="0%" stop-color="#aeb4be" stop-opacity=".15"/>
+      <stop offset="100%" stop-color="#aeb4be" stop-opacity="0"/>
+    </radialGradient>
+
+    <pattern id="s3-grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M30 0H0V30" fill="none" stroke="#ffffff" stroke-opacity=".025"/>
+    </pattern>
+
+    <clipPath id="s3-frame">
+      <rect x="1" y="1" width="998" height="328" rx="14"/>
+    </clipPath>
+
+    <g id="s3-stat-card">
+      <rect width="214" height="65" rx="8" fill="#1c1c1c" stroke="#30302e"/>
+      <path d="M12 1H202" stroke="#aeb4be" stroke-opacity=".12"/>
+    </g>
+
+  </defs>
+
+  <style>
+
+    #section3 text {
+      font-family: "Segoe UI", Arial, sans-serif;
+    }
+
+    .s3-mono {
+      font-family: Consolas, monospace;
+      letter-spacing: 2px;
+    }
+
+    .s3-content {
+      animation: s3-appear 1.2s ease-out both;
+    }
+
+    .s3-orbit {
+      transform-origin: 820px 125px;
+      animation: s3-rotate 24s linear infinite;
+    }
+
+    .s3-infinity {
+      transform-origin: 820px 125px;
+      animation: s3-breathe 4s ease-in-out infinite;
+    }
+
+    .s3-ambient {
+      animation: s3-glow 5s ease-in-out infinite;
+    }
+
+    .s3-stat {
+      animation: s3-appear 1s ease-out both;
+    }
+
+    .s3-d1 { animation-delay: .15s; }
+    .s3-d2 { animation-delay: .30s; }
+    .s3-d3 { animation-delay: .45s; }
+    .s3-d4 { animation-delay: .60s; }
+
+    .s3-stat-number {
+      fill: url(#s3-silver);
+      font-size: 26px;
+      font-weight: 700;
+      text-anchor: middle;
+    }
+
+    .s3-stat-label {
+      fill: #a1a19d;
+      font-size: 11px;
+      letter-spacing: 1.5px;
+      text-anchor: middle;
+    }
+
+    @keyframes s3-appear {
+      from {
+        opacity: 0;
+        transform: translateY(8px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes s3-rotate {
+      from { transform: s3-rotate(0deg); }
+      to { transform: s3-rotate(360deg); }
+    }
+
+    @keyframes s3-breathe {
+      0%, 100% {
+        transform: scale(1);
+        opacity: .8;
+      }
+
+      50% {
+        transform: scale(1.06);
+        opacity: 1;
+      }
+    }
+
+    @keyframes s3-glow {
+      0%, 100% { opacity: .5; }
+      50% { opacity: 1; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      * {
+        animation: none !important;
+      }
+    }
+
+  </style>
+
+  <!-- BACKGROUND -->
+  <rect x=".5" y=".5" width="999" height="329" rx="14" fill="url(#s3-background)" stroke="url(#s3-border)"/>
+
+  <g clip-path="url(#s3-frame)">
+
+    <rect width="1000" height="330" fill="url(#s3-grid)"/>
+
+    <circle class="s3-ambient" cx="820" cy="125" r="160" fill="url(#s3-ambient)"/>
+
+  </g>
+
+  <!-- TOP LABELS -->
+  <g class="s3-mono" font-size="11" fill="#aeb4be">
+
+    <text x="40" y="34">01 / FEATURED PROJECT</text>
+
+    <text x="960" y="34" text-anchor="end">V1.0.0</text>
+
+  </g>
+
+  <path d="M40 49H960" stroke="#30302e"/>
+
+  <!-- MAIN CONTENT -->
+  <g class="s3-content">
+
+    <text x="40" y="98" font-size="42" font-weight="700" fill="url(#s3-silver)">
+      Together
+    </text>
+
+    <text x="40" y="124" class="s3-mono" font-size="11" fill="#aeb4be">
+      PROGRESSIVE WEB APPLICATION
+    </text>
+
+    <g font-size="16" fill="#d1d1d1">
+
+      <text x="40" y="157">
+        A customizable PWA featuring relationship milestones,
+      </text>
+
+      <text x="40" y="180">
+        animated themes, multilingual support, event reminders
+      </text>
+
+      <text x="40" y="203">
+        and offline functionality.
+      </text>
+
+    </g>
+
+  </g>
+
+  <!-- ORBITAL DECORATION -->
+  <circle cx="820" cy="125" r="65" fill="none" stroke="#30302e"/>
+
+  <circle cx="820" cy="125" r="54" fill="none" stroke="#aeb4be" stroke-opacity=".25" stroke-dasharray="3 7"/>
+
+  <g class="s3-orbit">
+
+    <ellipse cx="820" cy="125" rx="85" ry="38" transform="rotate(-25 820 125)" fill="none" stroke="#aeb4be" stroke-opacity=".35"/>
+
+    <circle cx="897" cy="89" r="3" fill="#e5e7eb"/>
+
+  </g>
+
+  <!-- INFINITY SYMBOL -->
+  <g class="s3-infinity">
+
+    <path d="M820 125              C798 87 767 103 773 130              C780 158 805 147 820 125              C842 87 873 103 867 130              C860 158 835 147 820 125Z" fill="none" stroke="url(#s3-silver)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  </g>
+
+  <!-- STATISTICS -->
+  <g transform="translate(40 220)">
+    <g class="s3-stat s3-d1">
+      <use href="#s3-stat-card"/>
+      <text class="s3-stat-number" x="107" y="30">48</text>
+      <text class="s3-stat-label" x="107" y="49">THEMES</text>
+    </g>
+  </g>
+
+  <g transform="translate(275 220)">
+    <g class="s3-stat s3-d2">
+      <use href="#s3-stat-card"/>
+      <text class="s3-stat-number" x="107" y="30">06</text>
+      <text class="s3-stat-label" x="107" y="49">LAYOUTS</text>
+    </g>
+  </g>
+
+  <g transform="translate(510 220)">
+    <g class="s3-stat s3-d3">
+      <use href="#s3-stat-card"/>
+      <text class="s3-stat-number" x="107" y="30">12</text>
+      <text class="s3-stat-label" x="107" y="49">EFFECTS</text>
+    </g>
+  </g>
+
+  <g transform="translate(745 220)">
+    <g class="s3-stat s3-d4">
+      <use href="#s3-stat-card"/>
+      <text class="s3-stat-number" x="107" y="30">03</text>
+      <text class="s3-stat-label" x="107" y="49">LANGUAGES</text>
+    </g>
+  </g>
+
+  <!-- FOOTER -->
+  <path d="M40 298H960" stroke="#30302e"/>
+
+  <text x="40" y="317" class="s3-mono" font-size="10" fill="#aeb4be">
+    HTML · CSS · JAVASCRIPT · PWA · I18N
+  </text>
+
+  <!-- PRIVATE REPOSITORY -->
+  <g transform="translate(815 305)" fill="none" stroke="#a1a19d" stroke-width="1.3" stroke-linecap="round">
+
+    <rect x="1" y="5" width="10" height="8" rx="2"/>
+
+    <path d="M3 5V3A3 3 0 0 1 9 3V5"/>
+
+  </g>
+
+  <text x="960" y="317" text-anchor="end" font-size="11" fill="#a1a19d">
+    Private repository
+  </text>
+
+</svg></svg><svg width="500" height="240" viewBox="0 0 500 240" x="0" y="1500" id="section4"><rect width="500" height="240" fill="#141414"/><svg width="452" height="217" viewBox="0 0 490 235" role="img" aria-labelledby="s4-title s4-desc" x="40" y="0">
+<title id="s4-title">Personal Portfolio</title><desc id="s4-desc">Personal website showcasing my projects, technical skills and professional profile. PUBLIC REPOSITORY</desc>
+<defs><linearGradient id="s4-bg" x2="1" y2="1"><stop stop-color="#202020"/><stop offset="1" stop-color="#101010"/></linearGradient><linearGradient id="s4-silver"><stop stop-color="#f1f1ef"/><stop offset="1" stop-color="#aeb4be"/></linearGradient><radialGradient id="s4-glow"><stop stop-color="#aeb4be" stop-opacity=".13"/><stop offset="1" stop-color="#aeb4be" stop-opacity="0"/></radialGradient><clipPath id="s4-frame"><rect x="1" y="1" width="488" height="233" rx="14"/></clipPath></defs>
+<style>#section4 text {font-family:Segoe UI,Arial,sans-serif}.s4-mono{font-family:Consolas,monospace;letter-spacing:1.2px}.s4-content{animation:s4-appear 1s ease-out both}.s4-light{animation:s4-pulse 4s ease-in-out infinite}@keyframes s4-appear{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}@keyframes s4-pulse{0%,100%{opacity:.4}50%{opacity:1}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x=".5" y=".5" width="489" height="234" rx="14" fill="url(#s4-bg)" stroke="#30302e"/>
+<g clip-path="url(#s4-frame)"><circle class="s4-light" cx="45" cy="45" r="110" fill="url(#s4-glow)"/></g>
+<rect x="24" y="22" width="58" height="58" rx="10" fill="#1c1c1c" stroke="#555555"/>
+<g transform="translate(33 31)" fill="none" stroke="#e5e7eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="20" cy="20" r="17"/><ellipse cx="20" cy="20" rx="8" ry="17"/><path d="M3 20H37M7 10H33M7 30H33"/></g>
+<text x="466" y="35" text-anchor="end" class="s4-mono" font-size="11" fill="#a1a19d">02 / PROJECT</text>
+<circle class="s4-light" cx="463" cy="55" r="3" fill="#aeb4be"/>
+<g class="s4-content"><text x="24" y="113" font-size="27" font-weight="700" fill="url(#s4-silver)">Personal Portfolio</text><g font-size="15" fill="#d1d1d1"><text x="24" y="143">Personal website showcasing my projects,</text><text x="24" y="164">technical skills and professional profile.</text></g></g>
+<path d="M24 181H466" stroke="#30302e"/><text x="24" y="201" class="s4-mono" font-size="11" fill="#aeb4be">HTML · CSS · JAVASCRIPT</text><text x="24" y="220" class="s4-mono" font-size="10" fill="#a1a19d">PUBLIC REPOSITORY</text>
+</svg></svg><svg width="500" height="240" viewBox="0 0 500 240" x="500" y="1500" id="section5"><rect width="500" height="240" fill="#141414"/><svg width="452" height="217" viewBox="0 0 490 235" role="img" aria-labelledby="s5-title s5-desc" x="8" y="0">
+<title id="s5-title">Dino Runner</title><desc id="s5-desc">A Chrome Dino-inspired arcade game built with Python and Pygame. NOT YET PUBLISHED</desc>
+<defs><linearGradient id="s5-bg" x2="1" y2="1"><stop stop-color="#202020"/><stop offset="1" stop-color="#101010"/></linearGradient><linearGradient id="s5-silver"><stop stop-color="#f1f1ef"/><stop offset="1" stop-color="#aeb4be"/></linearGradient><radialGradient id="s5-glow"><stop stop-color="#aeb4be" stop-opacity=".13"/><stop offset="1" stop-color="#aeb4be" stop-opacity="0"/></radialGradient><clipPath id="s5-frame"><rect x="1" y="1" width="488" height="233" rx="14"/></clipPath></defs>
+<style>#section5 text {font-family:Segoe UI,Arial,sans-serif}.s5-mono{font-family:Consolas,monospace;letter-spacing:1.2px}.s5-content{animation:s5-appear 1s ease-out both}.s5-light{animation:s5-pulse 4s ease-in-out infinite}@keyframes s5-appear{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}@keyframes s5-pulse{0%,100%{opacity:.4}50%{opacity:1}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x=".5" y=".5" width="489" height="234" rx="14" fill="url(#s5-bg)" stroke="#30302e"/>
+<g clip-path="url(#s5-frame)"><circle class="s5-light" cx="45" cy="45" r="110" fill="url(#s5-glow)"/></g>
+<rect x="24" y="22" width="58" height="58" rx="10" fill="#1c1c1c" stroke="#555555"/>
+<g transform="translate(33 31)" fill="none" stroke="#e5e7eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 9H28Q35 9 37 23L38 30Q38 36 32 32L26 26H14L8 32Q2 36 2 30L3 23Q5 9 12 9Z M9 18H19M14 13V23"/><circle cx="28" cy="16" r="1.5"/><circle cx="33" cy="21" r="1.5"/></g>
+<text x="466" y="35" text-anchor="end" class="s5-mono" font-size="11" fill="#a1a19d">03 / PROJECT</text>
+<circle class="s5-light" cx="463" cy="55" r="3" fill="#aeb4be"/>
+<g class="s5-content"><text x="24" y="113" font-size="27" font-weight="700" fill="url(#s5-silver)">Dino Runner</text><g font-size="15" fill="#d1d1d1"><text x="24" y="143">A Chrome Dino-inspired arcade game</text><text x="24" y="164">built with Python and Pygame.</text></g></g>
+<path d="M24 181H466" stroke="#30302e"/><text x="24" y="201" class="s5-mono" font-size="11" fill="#aeb4be">PYTHON · PYGAME</text><text x="24" y="220" class="s5-mono" font-size="10" fill="#a1a19d">NOT YET PUBLISHED</text>
+</svg></svg><svg width="500" height="240" viewBox="0 0 500 240" x="0" y="1740" id="section6"><rect width="500" height="240" fill="#141414"/><svg width="452" height="217" viewBox="0 0 490 235" role="img" aria-labelledby="s6-title s6-desc" x="40" y="0">
+<title id="s6-title">TaskFlow</title><desc id="s6-desc">A web development project focused on task management. PORTFOLIO PROJECT</desc>
+<defs><linearGradient id="s6-bg" x2="1" y2="1"><stop stop-color="#202020"/><stop offset="1" stop-color="#101010"/></linearGradient><linearGradient id="s6-silver"><stop stop-color="#f1f1ef"/><stop offset="1" stop-color="#aeb4be"/></linearGradient><radialGradient id="s6-glow"><stop stop-color="#aeb4be" stop-opacity=".13"/><stop offset="1" stop-color="#aeb4be" stop-opacity="0"/></radialGradient><clipPath id="s6-frame"><rect x="1" y="1" width="488" height="233" rx="14"/></clipPath></defs>
+<style>#section6 text {font-family:Segoe UI,Arial,sans-serif}.s6-mono{font-family:Consolas,monospace;letter-spacing:1.2px}.s6-content{animation:s6-appear 1s ease-out both}.s6-light{animation:s6-pulse 4s ease-in-out infinite}@keyframes s6-appear{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}@keyframes s6-pulse{0%,100%{opacity:.4}50%{opacity:1}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x=".5" y=".5" width="489" height="234" rx="14" fill="url(#s6-bg)" stroke="#30302e"/>
+<g clip-path="url(#s6-frame)"><circle class="s6-light" cx="45" cy="45" r="110" fill="url(#s6-glow)"/></g>
+<rect x="24" y="22" width="58" height="58" rx="10" fill="#1c1c1c" stroke="#555555"/>
+<g transform="translate(33 31)" fill="none" stroke="#e5e7eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="4" width="30" height="32" rx="4"/><path d="M10 13L13 16L18 10M22 13H29M10 24L13 27L18 21M22 24H29"/></g>
+<text x="466" y="35" text-anchor="end" class="s6-mono" font-size="11" fill="#a1a19d">04 / PROJECT</text>
+<circle class="s6-light" cx="463" cy="55" r="3" fill="#aeb4be"/>
+<g class="s6-content"><text x="24" y="113" font-size="27" font-weight="700" fill="url(#s6-silver)">TaskFlow</text><g font-size="15" fill="#d1d1d1"><text x="24" y="143">A web development project focused</text><text x="24" y="164">on task management.</text></g></g>
+<path d="M24 181H466" stroke="#30302e"/><text x="24" y="201" class="s6-mono" font-size="11" fill="#aeb4be">WEB DEVELOPMENT</text><text x="24" y="220" class="s6-mono" font-size="10" fill="#a1a19d">PORTFOLIO PROJECT</text>
+</svg></svg><svg width="500" height="240" viewBox="0 0 500 240" x="500" y="1740" id="section7"><rect width="500" height="240" fill="#141414"/><svg width="452" height="217" viewBox="0 0 490 235" role="img" aria-labelledby="s7-title s7-desc" x="8" y="0">
+<title id="s7-title">DevTools</title><desc id="s7-desc">A web project focused on utilities for developers. PORTFOLIO PROJECT</desc>
+<defs><linearGradient id="s7-bg" x2="1" y2="1"><stop stop-color="#202020"/><stop offset="1" stop-color="#101010"/></linearGradient><linearGradient id="s7-silver"><stop stop-color="#f1f1ef"/><stop offset="1" stop-color="#aeb4be"/></linearGradient><radialGradient id="s7-glow"><stop stop-color="#aeb4be" stop-opacity=".13"/><stop offset="1" stop-color="#aeb4be" stop-opacity="0"/></radialGradient><clipPath id="s7-frame"><rect x="1" y="1" width="488" height="233" rx="14"/></clipPath></defs>
+<style>#section7 text {font-family:Segoe UI,Arial,sans-serif}.s7-mono{font-family:Consolas,monospace;letter-spacing:1.2px}.s7-content{animation:s7-appear 1s ease-out both}.s7-light{animation:s7-pulse 4s ease-in-out infinite}@keyframes s7-appear{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}@keyframes s7-pulse{0%,100%{opacity:.4}50%{opacity:1}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x=".5" y=".5" width="489" height="234" rx="14" fill="url(#s7-bg)" stroke="#30302e"/>
+<g clip-path="url(#s7-frame)"><circle class="s7-light" cx="45" cy="45" r="110" fill="url(#s7-glow)"/></g>
+<rect x="24" y="22" width="58" height="58" rx="10" fill="#1c1c1c" stroke="#555555"/>
+<g transform="translate(33 31)" fill="none" stroke="#e5e7eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="36" height="30" rx="4"/><path d="M10 13L18 20L10 27M23 27H31"/></g>
+<text x="466" y="35" text-anchor="end" class="s7-mono" font-size="11" fill="#a1a19d">05 / PROJECT</text>
+<circle class="s7-light" cx="463" cy="55" r="3" fill="#aeb4be"/>
+<g class="s7-content"><text x="24" y="113" font-size="27" font-weight="700" fill="url(#s7-silver)">DevTools</text><g font-size="15" fill="#d1d1d1"><text x="24" y="143">A web project focused on utilities</text><text x="24" y="164">for developers.</text></g></g>
+<path d="M24 181H466" stroke="#30302e"/><text x="24" y="201" class="s7-mono" font-size="11" fill="#aeb4be">WEB DEVELOPMENT</text><text x="24" y="220" class="s7-mono" font-size="10" fill="#a1a19d">PORTFOLIO PROJECT</text>
+</svg></svg><svg width="1000" height="200" viewBox="0 0 1000 200" role="img" aria-label="Always evolving. Build, learn, repeat." x="0" y="1980" id="section8">
+
+  <path d="M0 0H1000V186Q1000 200 986 200H14Q0 200 0 186Z" fill="#141414"/><defs>
+
+    <linearGradient id="s8-background" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#171717"/>
+      <stop offset="100%" stop-color="#101010"/>
+    </linearGradient>
+
+    <linearGradient id="s8-silver">
+      <stop offset="0%" stop-color="#f1f1ef"/>
+      <stop offset="100%" stop-color="#aeb4be"/>
+    </linearGradient>
+
+    <radialGradient id="s8-ambient">
+      <stop offset="0%" stop-color="#aeb4be" stop-opacity=".16"/>
+      <stop offset="100%" stop-color="#aeb4be" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="s8-wave-gradient">
+      <stop offset="0%" stop-color="#aeb4be" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#aeb4be" stop-opacity=".4"/>
+      <stop offset="100%" stop-color="#aeb4be" stop-opacity="0"/>
+    </linearGradient>
+
+    <clipPath><path d="M0 0H1000V186Q1000 200 986 200H14Q0 200 0 186Z"/></clipPath></defs>
+
+  <style>
+
+    #section8 text {
+      font-family: "Segoe UI", Arial, sans-serif;
+    }
+
+    .s8-mono {
+      font-family: Consolas, monospace;
+      letter-spacing: 2px;
+    }
+
+    .s8-logo {
+      transform-origin: 500px 46px;
+      animation: s8-breathe 5s ease-in-out infinite;
+    }
+
+    .s8-ambient {
+      animation: s8-glow 6s ease-in-out infinite;
+    }
+
+    .s8-wave-one {
+      animation: s8-wave 8s ease-in-out infinite;
+    }
+
+    .s8-wave-two {
+      animation: s8-wave 10s ease-in-out infinite reverse;
+    }
+
+    .s8-wave-three {
+      animation: s8-wave 12s ease-in-out infinite;
+    }
+
+    .s8-particle {
+      animation: s8-twinkle 4s ease-in-out infinite;
+    }
+
+    .s8-d1 { animation-delay: .5s; }
+    .s8-d2 { animation-delay: 1s; }
+    .s8-d3 { animation-delay: 1.5s; }
+    .s8-d4 { animation-delay: 2s; }
+    .s8-d5 { animation-delay: 2.5s; }
+
+    .s8-content {
+      animation: s8-appear 1.2s ease-out both;
+    }
+
+    @keyframes s8-breathe {
+      0%, 100% {
+        transform: scale(1);
+        opacity: .85;
+      }
+
+      50% {
+        transform: scale(1.05);
+        opacity: 1;
+      }
+    }
+
+    @keyframes s8-glow {
+      0%, 100% { opacity: .4; }
+      50% { opacity: 1; }
+    }
+
+    @keyframes s8-wave {
+      0%, 100% {
+        transform: translateY(0);
+        opacity: .4;
+      }
+
+      50% {
+        transform: translateY(-7px);
+        opacity: .9;
+      }
+    }
+
+    @keyframes s8-twinkle {
+      0%, 100% { opacity: .15; }
+      50% { opacity: .85; }
+    }
+
+    @keyframes s8-appear {
+      from {
+        opacity: 0;
+        transform: translateY(6px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      * {
+        animation: none !important;
+      }
+    }
+
+  </style>
+
+  <!-- BACKGROUND -->
+  <g clip-path="url(#frame)">
+
+    <!-- AMBIENT LIGHT -->
+    <ellipse class="s8-ambient" cx="500" cy="200" rx="480" ry="170" fill="url(#s8-ambient)"/>
+
+    <!-- ANIMATED WAVES -->
+    <g fill="none" stroke="url(#s8-wave-gradient)" stroke-width="1">
+
+      <path class="s8-wave-one" d="M-20 174 Q500 80 1020 174"/>
+
+      <path class="s8-wave-two" d="M-20 185 Q500 108 1020 185"/>
+
+      <path class="s8-wave-three" d="M-20 196 Q500 136 1020 196"/>
+
+    </g>
+
+    <!-- PARTICLES -->
+    <g fill="#aeb4be">
+
+      <circle class="s8-particle s8-d1" cx="85" cy="43" r="1.5"/>
+      <circle class="s8-particle s8-d3" cx="150" cy="104" r="1"/>
+      <circle class="s8-particle s8-d2" cx="220" cy="61" r="1.5"/>
+      <circle class="s8-particle s8-d4" cx="310" cy="29" r="1"/>
+      <circle class="s8-particle s8-d5" cx="370" cy="92" r="1"/>
+      <circle class="s8-particle s8-d2" cx="630" cy="45" r="1.5"/>
+      <circle class="s8-particle s8-d1" cx="710" cy="93" r="1"/>
+      <circle class="s8-particle s8-d4" cx="790" cy="32" r="1.5"/>
+      <circle class="s8-particle s8-d3" cx="870" cy="76" r="1"/>
+      <circle class="s8-particle s8-d5" cx="930" cy="113" r="1.5"/>
+
+    </g>
+
+  </g>
+
+  <!-- DG LOGO -->
+  <g class="s8-logo">
+
+    <g transform="translate(473.25 18.5) scale(.5)">
+
+      <path d="M12 18 H35                C52 18 62 29 62 44                C62 59 52 70 35 70                H12 Z                M28 32 V56 H35                C43 56 48 52 48 44                C48 36 43 32 35 32 Z" fill="#f1f1ef" fill-rule="evenodd"/>
+
+      <path d="M94 44 L85 54                C81 50 77 48 72 48                C62 48 55 56 55 66                C55 76 62 83 72 83                H82 V73 H71 V61 H95 V89                C88 94 80 96 72 96                C55 96 42 83 42 66                C42 49 55 35 72 35                C81 35 88 38 94 44 Z" fill="#f1f1ef"/>
+
+      <path d="M17 83 L87 14 L76 33 L28 78 Z" fill="#aeb4be"/>
+
+    </g>
+
+  </g>
+
+  <!-- MAIN MESSAGE -->
+  <g class="s8-content" text-anchor="middle">
+
+    <text x="500" y="101" font-size="26" font-weight="600" fill="url(#s8-silver)">
+      Always evolving.
+    </text>
+
+    <text x="500" y="128" class="s8-mono" font-size="11" fill="#a1a19d">
+      BUILD · LEARN · REPEAT
+    </text>
+
+  </g>
+
+  <!-- BOTTOM DIVIDER -->
+  <path d="M40 157H960" stroke="#30302e"/>
+
+  <!-- FOOTER LABELS -->
+  <g class="s8-mono" font-size="10" fill="#a1a19d">
+
+    <text x="40" y="180">
+      DESIGNED WITH PURPOSE
+    </text>
+
+    <text x="960" y="180" text-anchor="end">
+      DAVID GARCÍA / 2026
+    </text>
+
+  </g>
+
+</svg></svg>
