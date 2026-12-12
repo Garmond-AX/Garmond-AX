@@ -106,37 +106,17 @@
   <g class="s0-content">
 
     <!-- HEADLINE -->
-    <text x="40" y="98" font-size="35" font-weight="700" fill="url(#s0-silver)">
-      Learning today.
-    </text>
-
-    <text x="40" y="137" font-size="35" font-weight="700" fill="#a1a19d">
-      Building tomorrow.
-    </text>
+    <text x="40" y="98" font-size="35" font-weight="700" fill="url(#s0-silver)">Hi, I'm David!</text>
 
     <!-- DESCRIPTION -->
     <g font-size="17" fill="#d1d1d1">
-
-      <text x="40" y="174">
-        Second-year Web Development student passionate about software engineering,
-      </text>
-
-      <text x="40" y="198">
-        cybersecurity, and technology.
-      </text>
-
+      <text x="40" y="136">I'm a second-year Web Development student passionate about software engineering,</text>
+      <text x="40" y="160">cybersecurity, and technology.</text>
     </g>
-
     <g font-size="15" fill="#a1a19d">
-
-      <text x="40" y="224">
-        Focused on building modern applications, exploring new technologies, and
-      </text>
-
-      <text x="40" y="245">
-        continuously improving my skills through personal projects.
-      </text>
-
+      <text x="40" y="192">I enjoy building modern applications, exploring new technologies, and continuously</text>
+      <text x="40" y="213">improving my skills through personal projects. I'm always looking for new challenges</text>
+      <text x="40" y="234">and opportunities to grow as a developer.</text>
     </g>
 
   </g>
