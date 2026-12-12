@@ -1,7 +1,7 @@
-<?xml version='1.0' encoding='utf-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="2180" viewBox="0 0 1000 2180" role="img" aria-label="About Me, Tech Stack, Featured Projects and Footer"><svg width="1000" height="340" viewBox="0 0 1000 340" role="img" aria-labelledby="s0-title s0-description" x="0" y="0" id="section0">
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="2180" viewBox="0 0 1000 2180" role="img" aria-label="About Me, Tech Stack, Featured Projects and Footer"><path d="M0 0H1000V2166Q1000 2180 986 2180H14Q0 2180 0 2166Z" fill="#141414"/><svg width="1000" height="340" viewBox="0 0 1000 340" role="img" aria-labelledby="s0-title s0-description" x="0" y="0" id="section0">
 
-  <rect width="1000" height="340" fill="#141414"/><title id="s0-title">About Me</title>
+  <title id="s0-title">About Me</title>
   <desc id="s0-description">
     Second-year Web Development student interested in software
     engineering, cybersecurity and continuous learning.
@@ -206,7 +206,7 @@
 
 </svg><svg width="1000" height="680" viewBox="0 0 1000 680" role="img" aria-labelledby="s1-title s1-description" x="0" y="340" id="section1">
 
-  <rect width="1000" height="680" fill="#141414"/><title id="s1-title">Tech Stack</title>
+  <title id="s1-title">Tech Stack</title>
   <desc id="s1-description">
     Frontend, backend, programming languages, databases,
     development tools and infrastructure.
@@ -599,7 +599,7 @@
 
 </svg><svg width="1000" height="150" viewBox="0 0 1000 150" role="img" aria-label="Featured Projects" x="0" y="1020" id="section2">
 
-  <rect width="1000" height="150" fill="#141414"/><defs>
+  <defs>
 
     <linearGradient id="s2-background" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#171717"/>
@@ -680,7 +680,7 @@
 
   </g>
 
-</svg><svg width="1000" height="330" viewBox="0 0 1000 330" x="0" y="1170" id="section3"><rect width="1000" height="330" fill="#141414"/><svg width="920" height="304" viewBox="0 0 1000 330" role="img" aria-labelledby="s3-title s3-description" x="40" y="0">
+</svg><svg width="1000" height="330" viewBox="0 0 1000 330" x="0" y="1170" id="section3"><svg width="920" height="304" viewBox="0 0 1000 330" role="img" aria-labelledby="s3-title s3-description" x="40" y="0">
 
   <title id="s3-title">Together</title>
 
@@ -947,7 +947,7 @@
     Private repository
   </text>
 
-</svg></svg><svg width="500" height="240" viewBox="0 0 500 240" x="0" y="1500" id="section4"><rect width="500" height="240" fill="#141414"/><svg width="452" height="217" viewBox="0 0 490 235" role="img" aria-labelledby="s4-title s4-desc" x="40" y="0">
+</svg></svg><svg width="500" height="240" viewBox="0 0 500 240" x="0" y="1500" id="section4"><svg width="452" height="217" viewBox="0 0 490 235" role="img" aria-labelledby="s4-title s4-desc" x="40" y="0">
 <title id="s4-title">Personal Portfolio</title><desc id="s4-desc">Personal website showcasing my projects, technical skills and professional profile. PUBLIC REPOSITORY</desc>
 <defs><linearGradient id="s4-bg" x2="1" y2="1"><stop stop-color="#202020"/><stop offset="1" stop-color="#101010"/></linearGradient><linearGradient id="s4-silver"><stop stop-color="#f1f1ef"/><stop offset="1" stop-color="#aeb4be"/></linearGradient><radialGradient id="s4-glow"><stop stop-color="#aeb4be" stop-opacity=".13"/><stop offset="1" stop-color="#aeb4be" stop-opacity="0"/></radialGradient><clipPath id="s4-frame"><rect x="1" y="1" width="488" height="233" rx="14"/></clipPath></defs>
 <style>#section4 text {font-family:Segoe UI,Arial,sans-serif}.s4-mono{font-family:Consolas,monospace;letter-spacing:1.2px}.s4-content{animation:s4-appear 1s ease-out both}.s4-light{animation:s4-pulse 4s ease-in-out infinite}@keyframes s4-appear{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}@keyframes s4-pulse{0%,100%{opacity:.4}50%{opacity:1}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
@@ -959,7 +959,7 @@
 <circle class="s4-light" cx="463" cy="55" r="3" fill="#aeb4be"/>
 <g class="s4-content"><text x="24" y="113" font-size="27" font-weight="700" fill="url(#s4-silver)">Personal Portfolio</text><g font-size="15" fill="#d1d1d1"><text x="24" y="143">Personal website showcasing my projects,</text><text x="24" y="164">technical skills and professional profile.</text></g></g>
 <path d="M24 181H466" stroke="#30302e"/><text x="24" y="201" class="s4-mono" font-size="11" fill="#aeb4be">HTML · CSS · JAVASCRIPT</text><text x="24" y="220" class="s4-mono" font-size="10" fill="#a1a19d">PUBLIC REPOSITORY</text>
-</svg></svg><svg width="500" height="240" viewBox="0 0 500 240" x="500" y="1500" id="section5"><rect width="500" height="240" fill="#141414"/><svg width="452" height="217" viewBox="0 0 490 235" role="img" aria-labelledby="s5-title s5-desc" x="8" y="0">
+</svg></svg><svg width="500" height="240" viewBox="0 0 500 240" x="500" y="1500" id="section5"><svg width="452" height="217" viewBox="0 0 490 235" role="img" aria-labelledby="s5-title s5-desc" x="8" y="0">
 <title id="s5-title">Dino Runner</title><desc id="s5-desc">A Chrome Dino-inspired arcade game built with Python and Pygame. NOT YET PUBLISHED</desc>
 <defs><linearGradient id="s5-bg" x2="1" y2="1"><stop stop-color="#202020"/><stop offset="1" stop-color="#101010"/></linearGradient><linearGradient id="s5-silver"><stop stop-color="#f1f1ef"/><stop offset="1" stop-color="#aeb4be"/></linearGradient><radialGradient id="s5-glow"><stop stop-color="#aeb4be" stop-opacity=".13"/><stop offset="1" stop-color="#aeb4be" stop-opacity="0"/></radialGradient><clipPath id="s5-frame"><rect x="1" y="1" width="488" height="233" rx="14"/></clipPath></defs>
 <style>#section5 text {font-family:Segoe UI,Arial,sans-serif}.s5-mono{font-family:Consolas,monospace;letter-spacing:1.2px}.s5-content{animation:s5-appear 1s ease-out both}.s5-light{animation:s5-pulse 4s ease-in-out infinite}@keyframes s5-appear{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}@keyframes s5-pulse{0%,100%{opacity:.4}50%{opacity:1}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
@@ -971,7 +971,7 @@
 <circle class="s5-light" cx="463" cy="55" r="3" fill="#aeb4be"/>
 <g class="s5-content"><text x="24" y="113" font-size="27" font-weight="700" fill="url(#s5-silver)">Dino Runner</text><g font-size="15" fill="#d1d1d1"><text x="24" y="143">A Chrome Dino-inspired arcade game</text><text x="24" y="164">built with Python and Pygame.</text></g></g>
 <path d="M24 181H466" stroke="#30302e"/><text x="24" y="201" class="s5-mono" font-size="11" fill="#aeb4be">PYTHON · PYGAME</text><text x="24" y="220" class="s5-mono" font-size="10" fill="#a1a19d">NOT YET PUBLISHED</text>
-</svg></svg><svg width="500" height="240" viewBox="0 0 500 240" x="0" y="1740" id="section6"><rect width="500" height="240" fill="#141414"/><svg width="452" height="217" viewBox="0 0 490 235" role="img" aria-labelledby="s6-title s6-desc" x="40" y="0">
+</svg></svg><svg width="500" height="240" viewBox="0 0 500 240" x="0" y="1740" id="section6"><svg width="452" height="217" viewBox="0 0 490 235" role="img" aria-labelledby="s6-title s6-desc" x="40" y="0">
 <title id="s6-title">TaskFlow</title><desc id="s6-desc">A web development project focused on task management. PORTFOLIO PROJECT</desc>
 <defs><linearGradient id="s6-bg" x2="1" y2="1"><stop stop-color="#202020"/><stop offset="1" stop-color="#101010"/></linearGradient><linearGradient id="s6-silver"><stop stop-color="#f1f1ef"/><stop offset="1" stop-color="#aeb4be"/></linearGradient><radialGradient id="s6-glow"><stop stop-color="#aeb4be" stop-opacity=".13"/><stop offset="1" stop-color="#aeb4be" stop-opacity="0"/></radialGradient><clipPath id="s6-frame"><rect x="1" y="1" width="488" height="233" rx="14"/></clipPath></defs>
 <style>#section6 text {font-family:Segoe UI,Arial,sans-serif}.s6-mono{font-family:Consolas,monospace;letter-spacing:1.2px}.s6-content{animation:s6-appear 1s ease-out both}.s6-light{animation:s6-pulse 4s ease-in-out infinite}@keyframes s6-appear{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}@keyframes s6-pulse{0%,100%{opacity:.4}50%{opacity:1}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
@@ -983,7 +983,7 @@
 <circle class="s6-light" cx="463" cy="55" r="3" fill="#aeb4be"/>
 <g class="s6-content"><text x="24" y="113" font-size="27" font-weight="700" fill="url(#s6-silver)">TaskFlow</text><g font-size="15" fill="#d1d1d1"><text x="24" y="143">A web development project focused</text><text x="24" y="164">on task management.</text></g></g>
 <path d="M24 181H466" stroke="#30302e"/><text x="24" y="201" class="s6-mono" font-size="11" fill="#aeb4be">WEB DEVELOPMENT</text><text x="24" y="220" class="s6-mono" font-size="10" fill="#a1a19d">PORTFOLIO PROJECT</text>
-</svg></svg><svg width="500" height="240" viewBox="0 0 500 240" x="500" y="1740" id="section7"><rect width="500" height="240" fill="#141414"/><svg width="452" height="217" viewBox="0 0 490 235" role="img" aria-labelledby="s7-title s7-desc" x="8" y="0">
+</svg></svg><svg width="500" height="240" viewBox="0 0 500 240" x="500" y="1740" id="section7"><svg width="452" height="217" viewBox="0 0 490 235" role="img" aria-labelledby="s7-title s7-desc" x="8" y="0">
 <title id="s7-title">DevTools</title><desc id="s7-desc">A web project focused on utilities for developers. PORTFOLIO PROJECT</desc>
 <defs><linearGradient id="s7-bg" x2="1" y2="1"><stop stop-color="#202020"/><stop offset="1" stop-color="#101010"/></linearGradient><linearGradient id="s7-silver"><stop stop-color="#f1f1ef"/><stop offset="1" stop-color="#aeb4be"/></linearGradient><radialGradient id="s7-glow"><stop stop-color="#aeb4be" stop-opacity=".13"/><stop offset="1" stop-color="#aeb4be" stop-opacity="0"/></radialGradient><clipPath id="s7-frame"><rect x="1" y="1" width="488" height="233" rx="14"/></clipPath></defs>
 <style>#section7 text {font-family:Segoe UI,Arial,sans-serif}.s7-mono{font-family:Consolas,monospace;letter-spacing:1.2px}.s7-content{animation:s7-appear 1s ease-out both}.s7-light{animation:s7-pulse 4s ease-in-out infinite}@keyframes s7-appear{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}@keyframes s7-pulse{0%,100%{opacity:.4}50%{opacity:1}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
@@ -997,7 +997,7 @@
 <path d="M24 181H466" stroke="#30302e"/><text x="24" y="201" class="s7-mono" font-size="11" fill="#aeb4be">WEB DEVELOPMENT</text><text x="24" y="220" class="s7-mono" font-size="10" fill="#a1a19d">PORTFOLIO PROJECT</text>
 </svg></svg><svg width="1000" height="200" viewBox="0 0 1000 200" role="img" aria-label="Always evolving. Build, learn, repeat." x="0" y="1980" id="section8">
 
-  <path d="M0 0H1000V186Q1000 200 986 200H14Q0 200 0 186Z" fill="#141414"/><defs>
+  <defs>
 
     <linearGradient id="s8-background" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0%" stop-color="#171717"/>
@@ -1020,7 +1020,7 @@
       <stop offset="100%" stop-color="#aeb4be" stop-opacity="0"/>
     </linearGradient>
 
-    <clipPath><path d="M0 0H1000V186Q1000 200 986 200H14Q0 200 0 186Z"/></clipPath></defs>
+    <clipPath id="s8-frame"><path d="M0 0H1000V186Q1000 200 986 200H14Q0 200 0 186Z"/></clipPath></defs>
 
   <style>
 
@@ -1123,7 +1123,7 @@
   </style>
 
   <!-- BACKGROUND -->
-  <g clip-path="url(#frame)">
+  <g clip-path="url(#s8-frame)">
 
     <!-- AMBIENT LIGHT -->
     <ellipse class="s8-ambient" cx="500" cy="200" rx="480" ry="170" fill="url(#s8-ambient)"/>
