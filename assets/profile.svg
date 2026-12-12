@@ -344,14 +344,11 @@
     </g>
 
     <!-- APACHE / SERVER -->
-    <g id="s1-server-icon" fill="none" stroke="#e5e7eb" stroke-width="2">
-
-      <rect x="3" y="4" width="34" height="13" rx="3"/>
-      <rect x="3" y="23" width="34" height="13" rx="3"/>
-      <circle cx="10" cy="10.5" r="1.5" fill="#aeb4be"/>
-      <circle cx="10" cy="29.5" r="1.5" fill="#aeb4be"/>
-      <path d="M23 10.5H31M23 29.5H31"/>
-
+    <g id="s1-server-icon">
+      <path d="M10 31 C9 27 11 22 14 17 C19 8 28 1 32 2 C38 4 32 16 28 21 L23 23 L26 23 C23 28 18 31 13 32 L9 36 L11 30 Z" fill="#aeb4be"/>
+      <path d="M14 27 C17 16 26 6 32 3 C34 4 34 7 32 11 L24 21 L18 26 Z" fill="#f1f1ef"/>
+      <path d="M7 39 Q13 22 30 5" fill="none" stroke="#e5e7eb" stroke-width="1.2" stroke-linecap="round"/>
+      <path d="M12 30 L9 25 M14 29 L20 28 M19 21 L16 18" fill="none" stroke="#171717" stroke-width="1" stroke-linecap="round"/>
     </g>
 
     <!-- VS CODE -->
