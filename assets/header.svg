@@ -48,7 +48,7 @@
     </pattern>
 
     <!-- FRAME -->
-    <clipPath><path d="M14 0H986Q1000 0 1000 14V360H0V14Q0 0 14 0Z"/></clipPath></defs>
+    <clipPath id="frame"><path d="M14 0H986Q1000 0 1000 14V360H0V14Q0 0 14 0Z"/></clipPath></defs>
 
   <style>
 
